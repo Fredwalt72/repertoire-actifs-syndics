@@ -429,5 +429,286 @@
   "url": "https://actifsavendre.tremblaycie.com/ultimate-auction/grande-lame-a-neige-jaune/",
   "ville": "L'Ascension-de-Notre-Seigneur",
   "items": []
+ },
+ {
+  "dateLimite": "2026-12-14",
+  "entreprise": "Induktion Géothermie inc.",
+  "evaluation": 61500,
+  "items": [
+   "Quincaillerie de ventilation et de géothermie",
+   "Pompes",
+   "Compresseurs"
+  ],
+  "mode": "Appel d'offres",
+  "region": "Capitale-Nationale",
+  "syndic": "Raymond Chabot inc.",
+  "titre": "Équipement, outillage et marchandises (ventilation et géothermie)",
+  "type": "Équipement et machinerie",
+  "url": "https://groupesis.ca/wp-content/uploads/2026/12/Cahier-de-vente.pdf",
+  "ville": "Québec"
+ },
+ {
+  "dateLimite": "2026-12-14",
+  "entreprise": "Induktion Géothermie inc.",
+  "evaluation": 4500,
+  "items": [],
+  "mode": "Appel d'offres",
+  "region": "Capitale-Nationale",
+  "syndic": "Raymond Chabot inc.",
+  "titre": "Conteneur maritime 20 pi incluant des marchandises pour ventilation",
+  "type": "Autre",
+  "url": "https://groupesis.ca/wp-content/uploads/2026/12/Cahier-de-vente.pdf",
+  "ville": "Québec"
+ },
+ {
+  "dateLimite": "2026-12-14",
+  "entreprise": "Induktion Géothermie inc.",
+  "evaluation": 7000,
+  "items": [],
+  "mode": "Appel d'offres",
+  "region": "Capitale-Nationale",
+  "syndic": "Raymond Chabot inc.",
+  "titre": "Remorque plateforme Laroche 8 pi × 20 pi, 2 essieux, avec bobine d'environ 3 000 pi de tuyaux géothermiques",
+  "type": "Véhicules",
+  "url": "https://groupesis.ca/wp-content/uploads/2026/12/Cahier-de-vente.pdf",
+  "ville": "Québec"
+ },
+ {
+  "dateLimite": "2026-12-14",
+  "entreprise": "Induktion Géothermie inc.",
+  "evaluation": 6500,
+  "items": [],
+  "mode": "Appel d'offres",
+  "region": "Capitale-Nationale",
+  "syndic": "Raymond Chabot inc.",
+  "titre": "Remorque fermée Idéal Cargo 7 pi × 14 pi",
+  "type": "Véhicules",
+  "url": "https://groupesis.ca/wp-content/uploads/2026/12/Cahier-de-vente.pdf",
+  "ville": "Québec"
+ },
+ {
+  "dateLimite": "2026-12-14",
+  "entreprise": "Induktion Géothermie inc.",
+  "evaluation": 15000,
+  "items": [],
+  "mode": "Appel d'offres",
+  "region": "Capitale-Nationale",
+  "syndic": "Raymond Chabot inc.",
+  "titre": "Mobilier de bureau et matériel informatique",
+  "type": "Autre",
+  "url": "https://groupesis.ca/wp-content/uploads/2026/12/Cahier-de-vente.pdf",
+  "ville": "Québec"
+ },
+ {
+  "dateLimite": "2026-12-14",
+  "entreprise": "Induktion Géothermie inc.",
+  "evaluation": 5000,
+  "items": [],
+  "mode": "Appel d'offres",
+  "region": "Capitale-Nationale",
+  "syndic": "Raymond Chabot inc.",
+  "titre": "Ensemble d'environ 13 ordinateurs portables Lenovo",
+  "type": "Autre",
+  "url": "https://groupesis.ca/wp-content/uploads/2026/12/Cahier-de-vente.pdf",
+  "ville": "Québec"
+ },
+ {
+  "dateLimite": null,
+  "entreprise": null,
+  "evaluation": 1195000,
+  "items": [],
+  "mode": "Gré à gré",
+  "region": "Capitale-Nationale",
+  "syndic": "Bresse syndics inc.",
+  "titre": "Maison à vendre — résidence unifamiliale, 104 rue du Petit-Pré (vente conjointe avec le copropriétaire, aucun débiteur nommé sur la fiche)",
+  "type": "Immeuble résidentiel",
+  "url": "https://bresse.com/actifs/maison_a_vendre/",
+  "ville": "Château-Richer"
+ },
+ {
+  "dateLimite": "2026-12-10",
+  "entreprise": "Gestion Beaulieu Chouinard Inc. (Scierie Avignon)",
+  "evaluation": 270600,
+  "items": [
+   "Roulotte-bureau",
+   "Scierie (± 4 200 pi²)",
+   "Cabane de bois pour biomasse",
+   "Hangar d'entreposage",
+   "Lot de cages de séchage (± 8)"
+  ],
+  "mode": "Appel d'offres",
+  "region": "Gaspésie–Îles-de-la-Madeleine",
+  "syndic": "Mallette syndics et gestionnaires inc.",
+  "titre": "Immeubles et terrain — scierie au 95, rang Saint-Joseph Sud (évaluation municipale)",
+  "type": "Immeuble commercial ou industriel",
+  "url": "https://syndics.mallette.ca/dossiers-publics/gestion-beaulieu-chouinard-inc",
+  "ville": "Saint-Alexis-de-Matapédia"
+ },
+ {
+  "dateLimite": "2026-12-10",
+  "entreprise": "Gestion Beaulieu Chouinard Inc. (Scierie Avignon)",
+  "evaluation": 31565,
+  "items": [
+   "Mobilier de bureau (bureaux, chaises, armoires, étagères)",
+   "Équipement informatique",
+   "Cloueuse à air Porter Cable NS-150A",
+   "Scie à onglet coulissante Transmaster TM26005",
+   "Meuleuse d'angle Mastercraft",
+   "Convoyeurs à rouleaux, à courroie et à chaînes",
+   "Affûteuse à lame de scie à ruban Wood-Mizer et banc de réglage",
+   "Cercleuse (strappeuse) Strapex Allpack",
+   "Transpalettes (2)",
+   "Lots de planches et lattes de bois usinées, bois de bouleau pour chauffage"
+  ],
+  "mode": "Appel d'offres",
+  "region": "Gaspésie–Îles-de-la-Madeleine",
+  "syndic": "Mallette syndics et gestionnaires inc.",
+  "titre": "Ameublement, équipement informatique et outillage, bois de finition et de chauffage",
+  "type": "Équipement et machinerie",
+  "url": "https://syndics.mallette.ca/dossiers-publics/gestion-beaulieu-chouinard-inc",
+  "ville": "Saint-Alexis-de-Matapédia"
+ },
+ {
+  "dateLimite": "2026-12-10",
+  "entreprise": "Gestion Beaulieu Chouinard Inc. (Scierie Avignon)",
+  "evaluation": 15000,
+  "items": [
+   "Générateur de biomasse Sequoia, modèle GE-60",
+   "Cheminée en acier inoxydable",
+   "Unité de chauffage modèle X300 (année 2025)"
+  ],
+  "mode": "Appel d'offres",
+  "region": "Gaspésie–Îles-de-la-Madeleine",
+  "syndic": "Mallette syndics et gestionnaires inc.",
+  "titre": "Générateur de biomasse Sequoia GE-60",
+  "type": "Équipement et machinerie",
+  "url": "https://syndics.mallette.ca/dossiers-publics/gestion-beaulieu-chouinard-inc",
+  "ville": "Saint-Alexis-de-Matapédia"
+ },
+ {
+  "dateLimite": "2026-12-03",
+  "entreprise": "9035-0653 Québec Inc. (Les Bières Microbec)",
+  "evaluation": 10275,
+  "items": [
+   "Bureaux de travail, chaises de secrétaire et chaises visiteur",
+   "Armoires, classeurs horizontaux et étagères en mélamine",
+   "Ordinateurs (Vento, Asus, Cougar, Thermaltake, Fury) avec écrans et périphériques",
+   "Multifonctions Brother (MFC-L27000DC, MFC-9130CW, MFC-2730DW) et Lexmark XM3350",
+   "Imprimantes HP LaserJet (1020, P4014DN, 92015DN)",
+   "Téléphones Yealink et interphones Hosmart",
+   "Numériseur de chèques Digital Check CX30",
+   "Onduleurs CyberPower et APC Pro 1300, pare-feu WatchGuard Firebox T15-W"
+  ],
+  "mode": "Appel d'offres",
+  "region": "Bas-Saint-Laurent",
+  "syndic": "Mallette syndics et gestionnaires inc.",
+  "titre": "Ameublement et informatique — 1339, avenue du Phare Ouest",
+  "type": "Équipement et machinerie",
+  "url": "https://syndics.mallette.ca/dossiers-publics/9035-0653-quebec-inc-les-bieres-microbec",
+  "ville": "Matane"
+ },
+ {
+  "dateLimite": "2026-12-03",
+  "entreprise": "9035-0653 Québec Inc. (Les Bières Microbec)",
+  "evaluation": 47197,
+  "items": [
+   "Chambre froide complète (± 16 pi × 8 pi)",
+   "Réfrigérateurs à bière Beverage Air (1 à 6 têtes) et Ideal",
+   "Refroidisseurs de ligne à bière (8)",
+   "Réfrigérateur vertical 2 portes vitrées Pit Caribou",
+   "Chariot élévateur Crown WP3235-45",
+   "Transpalettes (4)",
+   "Diables en aluminium et en métal",
+   "Compresseur à air DeWalt",
+   "Polisseuse à plancher Viper VN20DS et balayeuse Maximum 45 L",
+   "Racks de métal rouge (± 12 pi × 42 po × 11 pi) — 21 unités",
+   "Lot de têtes de pompes diverses (± 20)"
+  ],
+  "mode": "Appel d'offres",
+  "region": "Bas-Saint-Laurent",
+  "syndic": "Mallette syndics et gestionnaires inc.",
+  "titre": "Équipement et outillage — distributeur de bières de microbrasseries",
+  "type": "Équipement et machinerie",
+  "url": "https://syndics.mallette.ca/dossiers-publics/9035-0653-quebec-inc-les-bieres-microbec",
+  "ville": "Matane"
+ },
+ {
+  "dateLimite": "2026-12-03",
+  "entreprise": "9035-0653 Québec Inc. (Les Bières Microbec)",
+  "evaluation": 30000,
+  "items": [
+   "Camion cube Ford F-550 2020, blanc, moteur 6,7 L diesel, automatique, boîte 16 pi, 184 716 km"
+  ],
+  "mode": "Appel d'offres",
+  "region": "Bas-Saint-Laurent",
+  "syndic": "Mallette syndics et gestionnaires inc.",
+  "titre": "Matériel roulant — camion cube Ford F-550 2020, 184 716 km",
+  "type": "Véhicules",
+  "url": "https://syndics.mallette.ca/dossiers-publics/9035-0653-quebec-inc-les-bieres-microbec",
+  "ville": "Matane"
+ },
+ {
+  "dateLimite": "2026-12-03",
+  "entreprise": "9035-0653 Québec Inc. (Les Bières Microbec)",
+  "evaluation": 8500,
+  "items": [
+   "Ford Transit 2017, blanc, moteur 3,2 L essence, automatique, 337 290 km"
+  ],
+  "mode": "Appel d'offres",
+  "region": "Bas-Saint-Laurent",
+  "syndic": "Mallette syndics et gestionnaires inc.",
+  "titre": "Matériel roulant — Ford Transit 2017, 337 290 km",
+  "type": "Véhicules",
+  "url": "https://syndics.mallette.ca/dossiers-publics/9035-0653-quebec-inc-les-bieres-microbec",
+  "ville": "Matane"
+ },
+ {
+  "dateLimite": "2026-12-03",
+  "entreprise": "9035-0653 Québec Inc. (Les Bières Microbec)",
+  "evaluation": 7500,
+  "items": [
+   "Honda Odyssey 2017, blanc, moteur 3,5 L essence, automatique, ± 175 000 km"
+  ],
+  "mode": "Appel d'offres",
+  "region": "Bas-Saint-Laurent",
+  "syndic": "Mallette syndics et gestionnaires inc.",
+  "titre": "Matériel roulant — Honda Odyssey 2017, ± 175 000 km",
+  "type": "Véhicules",
+  "url": "https://syndics.mallette.ca/dossiers-publics/9035-0653-quebec-inc-les-bieres-microbec",
+  "ville": "Matane"
+ },
+ {
+  "dateLimite": "2026-12-03",
+  "entreprise": "9035-0653 Québec Inc. (Les Bières Microbec)",
+  "evaluation": 12000,
+  "items": [
+   "Chariot élévateur électrique Raymond, modèle 20R30TT, 2 982 heures",
+   "Chargeur Battlec, modèle LF1 24-140-481"
+  ],
+  "mode": "Appel d'offres",
+  "region": "Bas-Saint-Laurent",
+  "syndic": "Mallette syndics et gestionnaires inc.",
+  "titre": "Matériel roulant — chariot élévateur électrique Raymond 20R30TT, 2 982 heures",
+  "type": "Équipement et machinerie",
+  "url": "https://syndics.mallette.ca/dossiers-publics/9035-0653-quebec-inc-les-bieres-microbec",
+  "ville": "Matane"
+ },
+ {
+  "dateLimite": "2027-02-01",
+  "entreprise": "EERS Global Technologies Inc. et EERS 2Live Inc. (groupe EERS)",
+  "evaluation": null,
+  "items": [
+   "Quasi-totalité des actifs relatifs à l'entreprise (santé auditive, protection auditive, technologies audio)",
+   "Offre d'achat de type « stalking horse » de Cook Medical Holdings LLC déjà déposée",
+   "Propositions d'investissement, de recapitalisation ou de refinancement aussi acceptées",
+   "Lettres d'intention (phase 1) au plus tard le 18 janvier 2027, 17 h ; offres fermes (phase 2) au plus tard le 1er février 2027, 17 h"
+  ],
+  "mode": "Appel d'offres",
+  "region": "Montréal",
+  "syndic": "Richter inc.",
+  "titre": "Processus de sollicitation de vente et d'investissement (SISP) — entreprise et quasi-totalité des actifs (technologies de santé et de protection auditive)",
+  "type": "Fonds de commerce",
+  "url": "https://www.richter.ca/fr/insolvencycase/technologies-mondiales-eers-inc/",
+  "ville": "Montréal"
  }
 ]
