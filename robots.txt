@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fredwalt72.github.io/repertoire-actifs-syndics/sitemap.xml
