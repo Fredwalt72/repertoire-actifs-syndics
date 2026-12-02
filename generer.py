@@ -10,8 +10,14 @@ html = r'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Répertoire des actifs des syndics du Québec</title>
-<meta name="description" content="Index des actifs vendus par les syndics autorisés en insolvabilité au Québec : immeubles, terrains, équipements, véhicules. Liens vers les offres officielles des syndics.">
+<title>Actifs de faillite à vendre au Québec — Répertoire des actifs des syndics</title>
+<meta name="description" content="Tous les actifs de faillite présentement à vendre au Québec, regroupés en un seul endroit : appels d'offres et ventes des syndics autorisés en insolvabilité — immeubles, terrains, fonds de commerce, équipements, véhicules. Mis à jour chaque jour, avec liens vers les offres officielles.">
+<link rel="canonical" href="https://fredwalt72.github.io/repertoire-actifs-syndics/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Actifs de faillite à vendre au Québec — Répertoire des actifs des syndics">
+<meta property="og:description" content="Immeubles, terrains, fonds de commerce, équipements et véhicules vendus par les syndics du Québec : tous les appels d'offres ouverts, au même endroit, mis à jour chaque jour.">
+<meta property="og:url" content="https://fredwalt72.github.io/repertoire-actifs-syndics/">
+<meta property="og:locale" content="fr_CA">
 <style>
 :root{--bg:#f6f7f9;--surface:#fff;--muted-bg:#eef1f4;--text:#1c2530;--muted:#5b6a78;--border:#d8dee5;--accent:#0a5c6e;--on-accent:#fff}
 @media (prefers-color-scheme: dark){:root{--bg:#12181d;--surface:#1b232a;--muted-bg:#232e37;--text:#e8edf1;--muted:#9db0bf;--border:#33414d;--accent:#3d9db5;--on-accent:#0b1418}}
