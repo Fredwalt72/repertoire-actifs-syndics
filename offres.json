@@ -236,110 +236,6 @@
   ]
  },
  {
-  "dateLimite": "2026-12-04",
-  "entreprise": null,
-  "evaluation": null,
-  "mode": "Encan",
-  "region": "Saguenay–Lac-Saint-Jean",
-  "syndic": "Tremblay & Cie Ltée",
-  "titre": "Kia Sorento 2022, 64 772 km (mise de départ 20 900 $)",
-  "type": "Véhicules",
-  "url": "https://actifsavendre.tremblaycie.com/ultimate-auction/kia-sorento-2022/",
-  "ville": "Chicoutimi",
-  "items": []
- },
- {
-  "dateLimite": "2026-12-04",
-  "entreprise": null,
-  "evaluation": null,
-  "mode": "Encan",
-  "region": "Saguenay–Lac-Saint-Jean",
-  "syndic": "Tremblay & Cie Ltée",
-  "titre": "Cadillac ATS 2018, 137 228 km (mise de départ 6 500 $)",
-  "type": "Véhicules",
-  "url": "https://actifsavendre.tremblaycie.com/ultimate-auction/cadillac-ats-2018/",
-  "ville": "Chicoutimi",
-  "items": []
- },
- {
-  "dateLimite": "2026-12-04",
-  "entreprise": null,
-  "evaluation": null,
-  "mode": "Encan",
-  "region": "Saguenay–Lac-Saint-Jean",
-  "syndic": "Tremblay & Cie Ltée",
-  "titre": "GMC Terrain 2016, 222 359 km (mise de départ 3 000 $)",
-  "type": "Véhicules",
-  "url": "https://actifsavendre.tremblaycie.com/ultimate-auction/vehicule-gmc-terrain-2016/",
-  "ville": "L'Ascension-de-Notre-Seigneur",
-  "items": []
- },
- {
-  "dateLimite": "2026-12-04",
-  "entreprise": null,
-  "evaluation": null,
-  "mode": "Encan",
-  "region": "Saguenay–Lac-Saint-Jean",
-  "syndic": "Tremblay & Cie Ltée",
-  "titre": "Camion International 4000 2005, 373 700 km (mise de départ 4 000 $)",
-  "type": "Véhicules",
-  "url": "https://actifsavendre.tremblaycie.com/ultimate-auction/camion-international-4000-2015/",
-  "ville": "L'Ascension-de-Notre-Seigneur",
-  "items": []
- },
- {
-  "dateLimite": "2026-12-04",
-  "entreprise": null,
-  "evaluation": null,
-  "mode": "Encan",
-  "region": "Saguenay–Lac-Saint-Jean",
-  "syndic": "Tremblay & Cie Ltée",
-  "titre": "Camion GMC C55 Topkick 2007, 95 000 km (mise de départ 2 000 $)",
-  "type": "Véhicules",
-  "url": "https://actifsavendre.tremblaycie.com/ultimate-auction/gmc-c55-topkick-2007/",
-  "ville": "L'Ascension-de-Notre-Seigneur",
-  "items": []
- },
- {
-  "dateLimite": "2026-12-04",
-  "entreprise": null,
-  "evaluation": null,
-  "mode": "Encan",
-  "region": "Saguenay–Lac-Saint-Jean",
-  "syndic": "Tremblay & Cie Ltée",
-  "titre": "Épandeur TENCO motorisé (mise de départ 1 000 $)",
-  "type": "Équipement et machinerie",
-  "url": "https://actifsavendre.tremblaycie.com/ultimate-auction/epandeur-tenco-motorise/",
-  "ville": "L'Ascension-de-Notre-Seigneur",
-  "items": []
- },
- {
-  "dateLimite": "2026-12-04",
-  "entreprise": null,
-  "evaluation": null,
-  "mode": "Encan",
-  "region": "Saguenay–Lac-Saint-Jean",
-  "syndic": "Tremblay & Cie Ltée",
-  "titre": "Gratte / lame rouge hydraulique (mise de départ 500 $)",
-  "type": "Équipement et machinerie",
-  "url": "https://actifsavendre.tremblaycie.com/ultimate-auction/gratte-lame-rouge-hydraulique/",
-  "ville": "L'Ascension-de-Notre-Seigneur",
-  "items": []
- },
- {
-  "dateLimite": "2026-12-04",
-  "entreprise": null,
-  "evaluation": null,
-  "mode": "Encan",
-  "region": "Saguenay–Lac-Saint-Jean",
-  "syndic": "Tremblay & Cie Ltée",
-  "titre": "Grande lame à neige jaune (mise de départ 500 $)",
-  "type": "Équipement et machinerie",
-  "url": "https://actifsavendre.tremblaycie.com/ultimate-auction/grande-lame-a-neige-jaune/",
-  "ville": "L'Ascension-de-Notre-Seigneur",
-  "items": []
- },
- {
   "dateLimite": "2026-12-14",
   "entreprise": "Induktion Géothermie inc.",
   "evaluation": 61500,
@@ -351,9 +247,13 @@
   "url": "https://groupesis.ca/wp-content/uploads/2026/12/Cahier-de-vente.pdf",
   "ville": "Québec",
   "items": [
-   "Quincaillerie de ventilation et de géothermie",
-   "Pompes",
-   "Compresseurs"
+   "Pompes assorties, compresseurs d'air portatifs, récupératrice de fréon, génératrice portative, balances de réfrigérant, détecteurs de fuites de réfrigérant, perceuses à batterie, scies assorties, manomètres, niveaux lasers, banc de scie, marteaux perforateurs électriques",
+   "Escabeaux, échelles, chariots, étagères, outils manuels, trépieds, extincteurs, portatifs, coffres assortis",
+   "Raccords, coudes et tuyauterie en cuivre",
+   "Raccords et quincaillerie en acier et en fonte",
+   "Thermostats intelligents, contrôles électriques, éléments chauffants, câblage et fils électriques",
+   "Raccords et tuyauterie en PVC",
+   "Quincaillerie de ventilation et de géothermie"
   ]
  },
  {
@@ -997,5 +897,21 @@
   "url": "https://actifsavendre.lemieuxnoletsyndic.com/entreprise-ou-particulier/Maison-a-vendre-Lac-aux-Sables/actif/Maison",
   "ville": "Lac-aux-Sables",
   "items": []
+ },
+ {
+  "dateLimite": null,
+  "entreprise": null,
+  "evaluation": null,
+  "mode": "Appel d'offres",
+  "region": "Montréal",
+  "syndic": "MNP ltée",
+  "titre": "Immeuble commercial à locataires multiples — 186, place Sutton, Beaconsfield (30 709 pi² hors sol)",
+  "type": "Immeuble commercial ou industriel",
+  "url": "https://mnpdettes.ca/-/media/files/mnpdebt/corporate/corporate-engagements/assets/2026/9146-4503-quebec-inc/brochure-186-fr.pdf",
+  "ville": "Beaconsfield",
+  "items": [
+   "Immeuble de 30 709 pi² hors sol (57 402 pi² de terrain), 3 étages, construit en 1973",
+   "Zonage H309 autorisant un projet multirésidentiel de jusqu'à 48 logements"
+  ]
  }
 ]
