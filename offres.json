@@ -117,7 +117,7 @@
  {
   "dateLimite": "2026-12-08",
   "entreprise": "Résidence St-Louis Lafontaine inc.",
-  "evaluation": null,
+  "evaluation": 8149500,
   "mode": "Appel d'offres",
   "region": "Bas-Saint-Laurent",
   "syndic": "Raymond Chabot inc.",
@@ -900,7 +900,7 @@
  },
  {
   "dateLimite": null,
-  "entreprise": null,
+  "entreprise": "9146-4503 Québec Inc. (Investissements AMA)",
   "evaluation": null,
   "mode": "Appel d'offres",
   "region": "Montréal",
@@ -911,7 +911,8 @@
   "ville": "Beaconsfield",
   "items": [
    "Immeuble de 30 709 pi² hors sol (57 402 pi² de terrain), 3 étages, construit en 1973",
-   "Zonage H309 autorisant un projet multirésidentiel de jusqu'à 48 logements"
+   "Zonage H309 autorisant un projet multirésidentiel de jusqu'à 48 logements",
+   "Mandat couvrant aussi l’immeuble du 1435, rue Roberval, Saint-Bruno-de-Montarville (brochure distincte sur la fiche MNP)"
   ]
  }
 ]
