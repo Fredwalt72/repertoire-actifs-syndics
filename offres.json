@@ -115,117 +115,6 @@
     "items": []
   },
   {
-    "dateLimite": "2026-12-08",
-    "entreprise": "Résidence St-Louis Lafontaine inc.",
-    "evaluation": 8149500,
-    "mode": "Appel d'offres",
-    "region": "Bas-Saint-Laurent",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Résidence pour aînés de 124 unités, 473 rue Lafontaine",
-    "type": "Immeuble commercial ou industriel",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/residence-pour-aines-sise-au-473-rue-lafontaine-a-riviere-du-loup-2/",
-    "ville": "Rivière-du-Loup",
-    "items": []
-  },
-  {
-    "dateLimite": "2026-12-08",
-    "entreprise": "9377-2978 Québec inc. (Foresterie SN Cabot)",
-    "evaluation": 19300,
-    "mode": "Appel d'offres",
-    "region": "Gaspésie–Îles-de-la-Madeleine",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Terrain non aménagé situé au 364, rue Maguire à Nouvelle (QC)",
-    "type": "Terrain",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/terrain-non-amenage-situe-au-364-rue-maguire-a-nouvelle-qc/",
-    "ville": "Nouvelle",
-    "items": [
-      "Terrain non aménagé, cadastre 6 280 518, matricule 9432-97-3461-0-000-0000, superficie 7 553,90 m²"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-08",
-    "entreprise": "9377-2978 Québec inc. (Foresterie SN Cabot)",
-    "evaluation": 8500,
-    "mode": "Appel d'offres",
-    "region": "Gaspésie–Îles-de-la-Madeleine",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Marchandise, outillage et équipement",
-    "type": "Inventaire",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/marchandise-outillage-et-equipement/",
-    "ville": "Nouvelle",
-    "items": [
-      "Pièces de rechange pour machinerie (chaînes, crochets, rampes de chargement)",
-      "Réservoir de diesel 4 965 litres avec pompe (Industries Desjardins)",
-      "Pneus usagés (±20)",
-      "Laveuse à pression à essence Champion 3000 PSI",
-      "Réservoir en plastique 1 200 litres",
-      "Jeu complet de clés et douilles",
-      "Clés à chocs Milwaukee",
-      "Génératrice à essence King Canada 12 600 W",
-      "Barils vides assortis (±10)"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-08",
-    "entreprise": "9377-2978 Québec inc. (Foresterie SN Cabot)",
-    "evaluation": 5000,
-    "mode": "Appel d'offres",
-    "region": "Gaspésie–Îles-de-la-Madeleine",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Tête d'abattage de haute performance",
-    "type": "Équipement et machinerie",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/tete-dabattage-de-haute-performance/",
-    "ville": "Nouvelle",
-    "items": [
-      "Tête d'abattage de haute performance"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-08",
-    "entreprise": "9377-2978 Québec inc. (Foresterie SN Cabot)",
-    "evaluation": 250000,
-    "mode": "Appel d'offres",
-    "region": "Gaspésie–Îles-de-la-Madeleine",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Transporteur forestier TigerCat",
-    "type": "Équipement et machinerie",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/transporteur-forestier-tigercat/",
-    "ville": "Nouvelle",
-    "items": [
-      "Transporteur forestier TigerCat 1075C 2019, n/s 10751109, ± 17 000 heures"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-08",
-    "entreprise": "9377-2978 Québec inc. (Foresterie SN Cabot)",
-    "evaluation": 120000,
-    "mode": "Appel d'offres",
-    "region": "Gaspésie–Îles-de-la-Madeleine",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Abatteuse sur chenilles",
-    "type": "Équipement et machinerie",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/abatteuse-sur-chenilles/",
-    "ville": "Nouvelle",
-    "items": [
-      "Abatteuse sur chenilles TigerCat H855C 2014, n/s 85531211, 32 000 heures"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-08",
-    "entreprise": "9377-2978 Québec inc. (Foresterie SN Cabot)",
-    "evaluation": 400000,
-    "mode": "Appel d'offres",
-    "region": "Gaspésie–Îles-de-la-Madeleine",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Abatteuse sur chenilles",
-    "type": "Équipement et machinerie",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/abatteuse-sur-chenilles-2/",
-    "ville": "Nouvelle",
-    "items": [
-      "Abatteuse sur chenilles TigerCat H822E 2022, n/s 82234039, 11 058 heures"
-    ]
-  },
-  {
     "dateLimite": "2026-12-10",
     "entreprise": "Groupe GT Import Export inc.",
     "evaluation": null,
@@ -933,6 +822,173 @@
       "Immeuble de 30 709 pi² hors sol (57 402 pi² de terrain), 3 étages, construit en 1973",
       "Zonage H309 autorisant un projet multirésidentiel de jusqu'à 48 logements",
       "Mandat couvrant aussi l’immeuble du 1435, rue Roberval, Saint-Bruno-de-Montarville (brochure distincte sur la fiche MNP)"
+    ]
+  },
+  {
+    "dateLimite": "2026-12-17",
+    "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
+    "evaluation": 72000,
+    "items": [
+      "Matériel électrique et de plomberie",
+      "Accessoires et outils de quincaillerie",
+      "Produits de nettoyage et de maintenance"
+    ],
+    "mode": "Appel d'offres",
+    "region": "Capitale-Nationale",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Inventaire de marchandise de quincaillerie — lot 1 (Quincaillerie Corriveau, Sillery)",
+    "type": "Inventaire",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
+    "ville": "Québec"
+  },
+  {
+    "dateLimite": "2026-12-17",
+    "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
+    "evaluation": null,
+    "items": [
+      "2 distributeurs automatiques de colorants pour peinture Fluid Management",
+      "Brasseur de peinture à vortex Fluid Management",
+      "Machine à duplication de clefs semi-automatique Ilco",
+      "Lots d'outils à main variés"
+    ],
+    "mode": "Appel d'offres",
+    "region": "Capitale-Nationale",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Équipement et outillage — lot 2 (Quincaillerie Corriveau, Sillery)",
+    "type": "Équipement et machinerie",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
+    "ville": "Québec"
+  },
+  {
+    "dateLimite": "2026-12-17",
+    "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
+    "evaluation": null,
+    "items": [
+      "22 sections d'étagères à panneaux de 4 pi et 2 de 3 pi",
+      "9 sections d'étagères à panneaux 2 faces de 5 pi",
+      "7 sections d'étagères de bout de rangée de 3 pi",
+      "2 sections d'étagères 4 faces de 4 pi x 4 pi",
+      "Présentoirs variés, avec crochets, tablettes et paniers"
+    ],
+    "mode": "Appel d'offres",
+    "region": "Capitale-Nationale",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Étalage et étagères de quincaillerie — lot 3 (Quincaillerie Corriveau, Sillery)",
+    "type": "Équipement et machinerie",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
+    "ville": "Québec"
+  },
+  {
+    "dateLimite": "2026-12-17",
+    "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
+    "evaluation": null,
+    "items": [
+      "Moniteurs, claviers, imprimantes",
+      "Classeurs, coffre-fort",
+      "Fauteuils, chaises, ventilateur, table",
+      "Réfrigérateur, armoire en métal"
+    ],
+    "mode": "Appel d'offres",
+    "region": "Capitale-Nationale",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Ameublement — lot 4 (Quincaillerie Corriveau, Sillery)",
+    "type": "Autre",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
+    "ville": "Québec"
+  },
+  {
+    "dateLimite": "2026-12-17",
+    "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
+    "evaluation": null,
+    "items": [
+      "Chariot élévateur au propane Yale GLP050TGE85, série AB75B09694X, 10 850 heures"
+    ],
+    "mode": "Appel d'offres",
+    "region": "Capitale-Nationale",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Chariot élévateur au propane Yale GLP050TGE85 — lot 5 (Quincaillerie Corriveau, Sillery)",
+    "type": "Équipement et machinerie",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
+    "ville": "Québec"
+  },
+  {
+    "dateLimite": "2026-12-17",
+    "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
+    "evaluation": null,
+    "items": [
+      "Camion cube GMC Savana 2500 2017, boîte de 14 pieds, 137 469 km, NIV 1HA07SFF5HN000069"
+    ],
+    "mode": "Appel d'offres",
+    "region": "Capitale-Nationale",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Camion cube GMC Savana 2500 2017, boîte 14 pi — lot 6 (Quincaillerie Corriveau, Sillery)",
+    "type": "Véhicules",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
+    "ville": "Québec"
+  },
+  {
+    "dateLimite": "2026-12-16",
+    "entreprise": null,
+    "evaluation": 5400,
+    "items": [
+      "Lot 3 096 994 du cadastre du Québec, circonscription foncière de Chicoutimi",
+      "Lot 3 096 997 du cadastre du Québec, circonscription foncière de Chicoutimi",
+      "Lot 3 097 001 du cadastre du Québec, circonscription foncière de Chicoutimi"
+    ],
+    "mode": "Encan",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Trois terrains — Chicoutimi-Nord, lots 3 096 994, 3 096 997 et 3 097 001 (encan, prix actuel 10 000 $)",
+    "type": "Terrain",
+    "url": "https://actifsavendre.tremblaycie.com/ultimate-auction/trois-terrains-chicoutimi-nord/",
+    "ville": "Saguenay"
+  },
+  {
+    "dateLimite": "2026-12-14",
+    "entreprise": "Évasio, Jeux d'évasions inc.",
+    "evaluation": 170300,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Fiset & Associés Syndic inc.",
+    "titre": "Aménagements de trois salles de jeux et accessoires — lot 1 (Évasio, Brossard)",
+    "type": "Fonds de commerce",
+    "url": "https://groupesis.ca/wp-content/uploads/2026/12/DEMANDE-DE-SOUMISSIONS-EVASIONS-JEUX-DEVASIONS-INC-08-12-26-1.pdf",
+    "ville": "Brossard",
+    "items": [
+      "Droits dans les aménagements de trois salles de jeux, incluant les accessoires"
+    ]
+  },
+  {
+    "dateLimite": "2026-12-14",
+    "entreprise": "Évasio, Jeux d'évasions inc.",
+    "evaluation": 4700,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Fiset & Associés Syndic inc.",
+    "titre": "Mobilier de bureau et matériel informatique — lot 2 (Évasio, Brossard)",
+    "type": "Autre",
+    "url": "https://groupesis.ca/wp-content/uploads/2026/12/DEMANDE-DE-SOUMISSIONS-EVASIONS-JEUX-DEVASIONS-INC-08-12-26-1.pdf",
+    "ville": "Brossard",
+    "items": [
+      "Mobilier de bureau",
+      "Matériel informatique"
+    ]
+  },
+  {
+    "dateLimite": "2026-12-14",
+    "entreprise": "Évasio, Jeux d'évasions inc.",
+    "evaluation": 1,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Fiset & Associés Syndic inc.",
+    "titre": "Achalandage et propriété intellectuelle — lot 3 (Évasio, Brossard)",
+    "type": "Fonds de commerce",
+    "url": "https://groupesis.ca/wp-content/uploads/2026/12/DEMANDE-DE-SOUMISSIONS-EVASIONS-JEUX-DEVASIONS-INC-08-12-26-1.pdf",
+    "ville": "Brossard",
+    "items": [
+      "Droits du syndic",
+      "Achalandage",
+      "Propriété intellectuelle"
     ]
   }
 ]
