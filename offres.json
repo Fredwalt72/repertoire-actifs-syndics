@@ -115,26 +115,6 @@
     "items": []
   },
   {
-    "dateLimite": "2026-12-10",
-    "entreprise": "Groupe GT Import Export inc.",
-    "evaluation": null,
-    "mode": "Appel d'offres",
-    "region": null,
-    "syndic": "Bresse syndics inc.",
-    "titre": "Lot de bureaux, étagères et tables à assembler, transpalette et accessoires",
-    "type": "Autre",
-    "url": "https://bresse.com/actifs/groupe-gt-import-export-inc/",
-    "ville": null,
-    "items": [
-      "Bureaux à assembler",
-      "Étagères à assembler",
-      "Tables à assembler",
-      "Transpalette",
-      "Bureaux et étagères assemblés",
-      "Accessoires"
-    ]
-  },
-  {
     "dateLimite": "2026-12-14",
     "entreprise": "Induktion Géothermie inc.",
     "evaluation": 61500,
@@ -242,66 +222,6 @@
     "url": "https://bresse.com/actifs/maison_a_vendre/",
     "ville": "Château-Richer",
     "items": []
-  },
-  {
-    "dateLimite": "2026-12-10",
-    "entreprise": "Gestion Beaulieu Chouinard Inc. (Scierie Avignon)",
-    "evaluation": 270600,
-    "mode": "Appel d'offres",
-    "region": "Gaspésie–Îles-de-la-Madeleine",
-    "syndic": "Mallette syndics et gestionnaires inc.",
-    "titre": "Immeubles et terrain — scierie au 95, rang Saint-Joseph Sud (évaluation municipale)",
-    "type": "Immeuble commercial ou industriel",
-    "url": "https://syndics.mallette.ca/dossiers-publics/gestion-beaulieu-chouinard-inc",
-    "ville": "Saint-Alexis-de-Matapédia",
-    "items": [
-      "Roulotte-bureau",
-      "Scierie (± 4 200 pi²)",
-      "Cabane de bois pour biomasse",
-      "Hangar d'entreposage",
-      "Lot de cages de séchage (± 8)"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-10",
-    "entreprise": "Gestion Beaulieu Chouinard Inc. (Scierie Avignon)",
-    "evaluation": 31565,
-    "mode": "Appel d'offres",
-    "region": "Gaspésie–Îles-de-la-Madeleine",
-    "syndic": "Mallette syndics et gestionnaires inc.",
-    "titre": "Ameublement, équipement informatique et outillage, bois de finition et de chauffage",
-    "type": "Équipement et machinerie",
-    "url": "https://syndics.mallette.ca/dossiers-publics/gestion-beaulieu-chouinard-inc",
-    "ville": "Saint-Alexis-de-Matapédia",
-    "items": [
-      "Mobilier de bureau (bureaux, chaises, armoires, étagères)",
-      "Équipement informatique",
-      "Cloueuse à air Porter Cable NS-150A",
-      "Scie à onglet coulissante Transmaster TM26005",
-      "Meuleuse d'angle Mastercraft",
-      "Convoyeurs à rouleaux, à courroie et à chaînes",
-      "Affûteuse à lame de scie à ruban Wood-Mizer et banc de réglage",
-      "Cercleuse (strappeuse) Strapex Allpack",
-      "Transpalettes (2)",
-      "Lots de planches et lattes de bois usinées, bois de bouleau pour chauffage"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-10",
-    "entreprise": "Gestion Beaulieu Chouinard Inc. (Scierie Avignon)",
-    "evaluation": 15000,
-    "mode": "Appel d'offres",
-    "region": "Gaspésie–Îles-de-la-Madeleine",
-    "syndic": "Mallette syndics et gestionnaires inc.",
-    "titre": "Générateur de biomasse Sequoia GE-60",
-    "type": "Équipement et machinerie",
-    "url": "https://syndics.mallette.ca/dossiers-publics/gestion-beaulieu-chouinard-inc",
-    "ville": "Saint-Alexis-de-Matapédia",
-    "items": [
-      "Générateur de biomasse Sequoia, modèle GE-60",
-      "Cheminée en acier inoxydable",
-      "Unité de chauffage modèle X300 (année 2025)"
-    ]
   },
   {
     "dateLimite": "2027-02-01",
@@ -789,120 +709,120 @@
     "dateLimite": "2026-12-17",
     "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
     "evaluation": 72000,
-    "items": [
-      "Matériel électrique et de plomberie",
-      "Accessoires et outils de quincaillerie",
-      "Produits de nettoyage et de maintenance"
-    ],
     "mode": "Appel d'offres",
     "region": "Capitale-Nationale",
     "syndic": "Tremblay & Cie Ltée",
     "titre": "Inventaire de marchandise de quincaillerie — lot 1 (Quincaillerie Corriveau, Sillery)",
     "type": "Inventaire",
     "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
-    "ville": "Québec"
+    "ville": "Québec",
+    "items": [
+      "Matériel électrique et de plomberie",
+      "Accessoires et outils de quincaillerie",
+      "Produits de nettoyage et de maintenance"
+    ]
   },
   {
     "dateLimite": "2026-12-17",
     "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
     "evaluation": null,
-    "items": [
-      "2 distributeurs automatiques de colorants pour peinture Fluid Management",
-      "Brasseur de peinture à vortex Fluid Management",
-      "Machine à duplication de clefs semi-automatique Ilco",
-      "Lots d'outils à main variés"
-    ],
     "mode": "Appel d'offres",
     "region": "Capitale-Nationale",
     "syndic": "Tremblay & Cie Ltée",
     "titre": "Équipement et outillage — lot 2 (Quincaillerie Corriveau, Sillery)",
     "type": "Équipement et machinerie",
     "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
-    "ville": "Québec"
+    "ville": "Québec",
+    "items": [
+      "2 distributeurs automatiques de colorants pour peinture Fluid Management",
+      "Brasseur de peinture à vortex Fluid Management",
+      "Machine à duplication de clefs semi-automatique Ilco",
+      "Lots d'outils à main variés"
+    ]
   },
   {
     "dateLimite": "2026-12-17",
     "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
     "evaluation": null,
-    "items": [
-      "22 sections d'étagères à panneaux de 4 pi et 2 de 3 pi",
-      "9 sections d'étagères à panneaux 2 faces de 5 pi",
-      "7 sections d'étagères de bout de rangée de 3 pi",
-      "2 sections d'étagères 4 faces de 4 pi x 4 pi",
-      "Présentoirs variés, avec crochets, tablettes et paniers"
-    ],
     "mode": "Appel d'offres",
     "region": "Capitale-Nationale",
     "syndic": "Tremblay & Cie Ltée",
     "titre": "Étalage et étagères de quincaillerie — lot 3 (Quincaillerie Corriveau, Sillery)",
     "type": "Équipement et machinerie",
     "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
-    "ville": "Québec"
+    "ville": "Québec",
+    "items": [
+      "22 sections d'étagères à panneaux de 4 pi et 2 de 3 pi",
+      "9 sections d'étagères à panneaux 2 faces de 5 pi",
+      "7 sections d'étagères de bout de rangée de 3 pi",
+      "2 sections d'étagères 4 faces de 4 pi x 4 pi",
+      "Présentoirs variés, avec crochets, tablettes et paniers"
+    ]
   },
   {
     "dateLimite": "2026-12-17",
     "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
     "evaluation": null,
-    "items": [
-      "Moniteurs, claviers, imprimantes",
-      "Classeurs, coffre-fort",
-      "Fauteuils, chaises, ventilateur, table",
-      "Réfrigérateur, armoire en métal"
-    ],
     "mode": "Appel d'offres",
     "region": "Capitale-Nationale",
     "syndic": "Tremblay & Cie Ltée",
     "titre": "Ameublement — lot 4 (Quincaillerie Corriveau, Sillery)",
     "type": "Autre",
     "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
-    "ville": "Québec"
+    "ville": "Québec",
+    "items": [
+      "Moniteurs, claviers, imprimantes",
+      "Classeurs, coffre-fort",
+      "Fauteuils, chaises, ventilateur, table",
+      "Réfrigérateur, armoire en métal"
+    ]
   },
   {
     "dateLimite": "2026-12-17",
     "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
     "evaluation": null,
-    "items": [
-      "Chariot élévateur au propane Yale GLP050TGE85, série AB75B09694X, 10 850 heures"
-    ],
     "mode": "Appel d'offres",
     "region": "Capitale-Nationale",
     "syndic": "Tremblay & Cie Ltée",
     "titre": "Chariot élévateur au propane Yale GLP050TGE85 — lot 5 (Quincaillerie Corriveau, Sillery)",
     "type": "Équipement et machinerie",
     "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
-    "ville": "Québec"
+    "ville": "Québec",
+    "items": [
+      "Chariot élévateur au propane Yale GLP050TGE85, série AB75B09694X, 10 850 heures"
+    ]
   },
   {
     "dateLimite": "2026-12-17",
     "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
     "evaluation": null,
-    "items": [
-      "Camion cube GMC Savana 2500 2017, boîte de 14 pieds, 137 469 km, NIV 1HA07SFF5HN000069"
-    ],
     "mode": "Appel d'offres",
     "region": "Capitale-Nationale",
     "syndic": "Tremblay & Cie Ltée",
     "titre": "Camion cube GMC Savana 2500 2017, boîte 14 pi — lot 6 (Quincaillerie Corriveau, Sillery)",
     "type": "Véhicules",
     "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
-    "ville": "Québec"
+    "ville": "Québec",
+    "items": [
+      "Camion cube GMC Savana 2500 2017, boîte de 14 pieds, 137 469 km, NIV 1HA07SFF5HN000069"
+    ]
   },
   {
     "dateLimite": "2026-12-16",
     "entreprise": null,
     "evaluation": 5400,
-    "items": [
-      "Lot 3 096 994 du cadastre du Québec, circonscription foncière de Chicoutimi",
-      "Lot 3 096 997 du cadastre du Québec, circonscription foncière de Chicoutimi",
-      "Lot 3 097 001 du cadastre du Québec, circonscription foncière de Chicoutimi"
-    ],
     "mode": "Encan",
     "region": "Saguenay–Lac-Saint-Jean",
     "syndic": "Tremblay & Cie Ltée",
     "titre": "Trois terrains — Chicoutimi-Nord, lots 3 096 994, 3 096 997 et 3 097 001 (encan, prix actuel 10 000 $)",
     "type": "Terrain",
     "url": "https://actifsavendre.tremblaycie.com/ultimate-auction/trois-terrains-chicoutimi-nord/",
-    "ville": "Saguenay"
+    "ville": "Saguenay",
+    "items": [
+      "Lot 3 096 994 du cadastre du Québec, circonscription foncière de Chicoutimi",
+      "Lot 3 096 997 du cadastre du Québec, circonscription foncière de Chicoutimi",
+      "Lot 3 097 001 du cadastre du Québec, circonscription foncière de Chicoutimi"
+    ]
   },
   {
     "dateLimite": "2026-12-14",
@@ -950,6 +870,144 @@
       "Droits du syndic",
       "Achalandage",
       "Propriété intellectuelle"
+    ]
+  },
+  {
+    "dateLimite": "2027-01-11",
+    "entreprise": "Ferme Tournevent inc. et 9273-5877 Québec inc.",
+    "evaluation": 2521200,
+    "mode": "Appel d'offres",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Immeubles — maison, économusée, usine d'huile bio, centre de grains, entrepôt, grange et terre agricole, 352 rang Saint-Isidore (Ferme Tournevent)",
+    "type": "Immeuble commercial ou industriel",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/dans-laffaire-des-avis-dintention-de-ferme-tournevent-inc-9273-5877-quebec-inc/",
+    "ville": "Hébertville",
+    "items": [
+      "Maison, économusée, usine de transformation pour huile bio, centre de grains, entrepôt, grange, terre agricole",
+      "Lots cadastraux 4683817, 4683830, 4683871, 4685120",
+      "Selon le PAEF : 72,85 hectares en culture, 94,97 hectares en boisé et pour les bâtiments",
+      "Évaluation municipale : 2 521 200 $"
+    ]
+  },
+  {
+    "dateLimite": "2027-01-11",
+    "entreprise": "Ferme Tournevent inc. et 9273-5877 Québec inc.",
+    "evaluation": 569000,
+    "mode": "Appel d'offres",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Équipements de production d'huiles — embouteilleuse automatisée, ensemble de production, banderoleuse (Ferme Tournevent)",
+    "type": "Équipement et machinerie",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/dans-laffaire-des-avis-dintention-de-ferme-tournevent-inc-9273-5877-quebec-inc/",
+    "ville": "Hébertville",
+    "items": [
+      "Embouteilleuse automatisée (2024) — valeur estimée 400 000 $",
+      "Ensemble complet de production d'huile — valeur estimée 150 000 $",
+      "Banderoleuse à palettes (2024) — valeur estimée 12 000 $",
+      "Outils de production de la salle de transformation — valeur estimée 7 000 $"
+    ]
+  },
+  {
+    "dateLimite": "2027-01-11",
+    "entreprise": "Ferme Tournevent inc. et 9273-5877 Québec inc.",
+    "evaluation": 366000,
+    "mode": "Appel d'offres",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Équipements de production de centre de grains — cribles, trieur optique, balance combinatoire, rayonnage (Ferme Tournevent)",
+    "type": "Équipement et machinerie",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/dans-laffaire-des-avis-dintention-de-ferme-tournevent-inc-9273-5877-quebec-inc/",
+    "ville": "Hébertville",
+    "items": [
+      "Cribles : tamis, table densimétrique et trieur optique, manutention en inox pour grain de grade alimentaire — valeur estimée 240 000 $",
+      "Balance combinatoire 12 sorties — valeur estimée 50 000 $",
+      "Rayonnage à accumulation, 10 sections, 120 palettes — valeur estimée 40 000 $",
+      "Chargeur télescopique JCB — valeur estimée 15 000 $",
+      "Moulin à marteaux (2024) — valeur estimée 8 000 $",
+      "Chariot élévateur au propane CAT — valeur estimée 7 000 $",
+      "3 balances de plancher commerciales — valeur estimée 6 000 $"
+    ]
+  },
+  {
+    "dateLimite": "2027-01-11",
+    "entreprise": "Ferme Tournevent inc. et 9273-5877 Québec inc.",
+    "evaluation": 198000,
+    "mode": "Appel d'offres",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Équipements agricoles — moissonneuse-batteuse John Deere 9500, herse 40 pi, déchaumeuse Lemken (Ferme Tournevent)",
+    "type": "Équipement et machinerie",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/dans-laffaire-des-avis-dintention-de-ferme-tournevent-inc-9273-5877-quebec-inc/",
+    "ville": "Hébertville",
+    "items": [
+      "Moissonneuse-batteuse John Deere 9500 et table à tapis — valeur estimée 50 000 $",
+      "Herse 40 pi (2022) — valeur estimée 100 000 $",
+      "Déchaumeuse Lemken Smaragd 6 m — valeur estimée 20 000 $",
+      "Charrue traînée 5 versoirs — valeur estimée 10 000 $",
+      "Boîtes à grain — valeur estimée 8 000 $",
+      "Équipements de déneigement — valeur estimée 10 000 $"
+    ]
+  },
+  {
+    "dateLimite": "2027-01-11",
+    "entreprise": "Ferme Tournevent inc. et 9273-5877 Québec inc.",
+    "evaluation": 400000,
+    "mode": "Appel d'offres",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Stocks — grains biologiques, huiles, matériel d'emballage (Ferme Tournevent)",
+    "type": "Inventaire",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/dans-laffaire-des-avis-dintention-de-ferme-tournevent-inc-9273-5877-quebec-inc/",
+    "ville": "Hébertville",
+    "items": [
+      "Grains biologiques",
+      "Huiles",
+      "Matériel d'emballage"
+    ]
+  },
+  {
+    "dateLimite": "2027-01-11",
+    "entreprise": "Ferme Tournevent inc. et 9273-5877 Québec inc.",
+    "evaluation": null,
+    "mode": "Appel d'offres",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Équipement, outillage, roulant (Ferme Tournevent)",
+    "type": "Équipement et machinerie",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/dans-laffaire-des-avis-dintention-de-ferme-tournevent-inc-9273-5877-quebec-inc/",
+    "ville": "Hébertville",
+    "items": []
+  },
+  {
+    "dateLimite": "2027-01-11",
+    "entreprise": "Ferme Tournevent inc. et 9273-5877 Québec inc.",
+    "evaluation": null,
+    "mode": "Appel d'offres",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Ameublement divers (Ferme Tournevent)",
+    "type": "Autre",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/dans-laffaire-des-avis-dintention-de-ferme-tournevent-inc-9273-5877-quebec-inc/",
+    "ville": "Hébertville",
+    "items": []
+  },
+  {
+    "dateLimite": "2027-01-11",
+    "entreprise": "Ferme Tournevent inc. et 9273-5877 Québec inc.",
+    "evaluation": null,
+    "mode": "Appel d'offres",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "syndic": "Tremblay & Cie Ltée",
+    "titre": "Intangibles — noms, marques de commerce, site web transactionnel, numéros de téléphone (Ferme Tournevent)",
+    "type": "Autre",
+    "url": "https://actifsavendre.tremblaycie.com/faillites/dans-laffaire-des-avis-dintention-de-ferme-tournevent-inc-9273-5877-quebec-inc/",
+    "ville": "Hébertville",
+    "items": [
+      "Noms",
+      "Marques de commerce",
+      "Site web transactionnel",
+      "Numéros de téléphone"
     ]
   }
 ]
