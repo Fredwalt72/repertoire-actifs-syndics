@@ -38,6 +38,8 @@ a.btn{display:inline-block;padding:8px 13px;border-radius:8px;background:var(--a
 button.itemsbtn{margin-top:10px;padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--muted-bg);color:var(--text);font-size:13px;cursor:pointer}
 ul.items{margin:8px 0 2px;padding-left:20px;font-size:13px;line-height:1.55}
 .empty{padding:22px;text-align:center;color:var(--muted)}
+.bandeau{background:#fff3d6;border:1px solid #e3b341;color:#5b4300;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.5;margin:0 0 14px}
+@media (prefers-color-scheme:dark){.bandeau{background:#3a2f10;border-color:#8a6d1f;color:#f3d98b}}
 footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-top:1px solid var(--border);padding-top:14px}
 </style>
 </head>
@@ -47,6 +49,7 @@ footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-
     <h1>Répertoire des actifs des syndics du Québec</h1>
     <p>Index des actifs présentement offerts en vente au Québec : ventes de syndics autorisés en insolvabilité et objets aux encans. Cherchez un objet, filtrez par type de vente, catégorie et région. Le prix et les conditions se trouvent chez le syndic ou l'encanteur, en cliquant. Mise à jour : 12 décembre 2026.</p>
   </header>
+  <div class="bandeau">🏛️ <b>Ventes pour taxes : bientôt ici.</b> Les ventes d'immeubles pour non-paiement de taxes ne sont pas encore affichées. Les municipalités et les MRC publieront leurs avis prochainement, surtout au printemps, et nous les ajouterons ici dès leur parution.</div>
   <div class="filters">
     <label style="flex:1 1 100%">Que cherchez-vous ?<input id="f-q" type="search" placeholder="Ex. génératrice, compresseur, haut-parleur, camion…"></label>
     <label>Type de vente<select id="f-vente">
@@ -54,6 +57,7 @@ footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-
       <option value="Vente de syndic">Vente de syndic</option>
       <option value="Vente par encan">Vente par encan</option>
       <option value="Appel d'offres">Appel d'offres</option>
+      <option value="Vente pour taxes">Vente pour taxes (bientôt)</option>
     </select></label>
     <label>Catégorie<select id="f-type"></select></label>
     <label>Région<select id="f-region"></select></label>
