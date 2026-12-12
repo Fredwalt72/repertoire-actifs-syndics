@@ -50,13 +50,81 @@ def sans_accent(s):
                    if unicodedata.category(c) != 'Mn').lower()
 
 
+def _mots(liste):
+    # Pluriels FR/EN reconnus : micro -> micros, cable -> cables, etc.
+    return r'\b(?:' + '|'.join(m + r'(?:s|x|es)?' for m in liste) + r')\b'
+
+
+VEHICULES = _mots(['camion', 'truck', 'camionnette', 'auto', 'automobile',
+                   'voiture', 'berline', 'sedan', 'vus', 'suv', 'pickup',
+                   'fourgon', 'van', 'minivan', 'vehicule', 'vehicle',
+                   'remorque', 'trailer', 'motoneige', 'snowmobile', 'vtt',
+                   'atv', 'quad', 'moto', 'motorcycle', 'bateau', 'boat',
+                   'ponton', 'roulotte', 'tracteur', 'tractor'])
+INVENTAIRE = (r"\b(?:lot (?:de|d'|of)|paquets?|pack of|boites? de|box(?:es)? of|"
+              r'quantites?|assortis?|assorties?|assorted|inventaires?|stock|'
+              r'marchandises?|matieres premieres|en vrac|bulk|'
+              r'articles divers|objets divers)\b')
+EQUIPEMENT = _mots([
+    'machine', 'moteur', 'motor', 'compresseur', 'compressor', 'soudeuse',
+    'welder', 'perceuse', 'drill', 'scie', 'saw', 'outil', 'tool',
+    'equipement', 'equipment', 'ecran', 'screen', 'speaker', 'amplificateur',
+    'amplifier', 'console', 'micro', 'microphone', 'projecteur', 'projector',
+    'camera', 'ordinateur', 'computer', 'imprimante', 'printer',
+    'generatrice', 'generator', 'pompe', 'pump', 'convoyeur', 'conveyor',
+    'presse', 'tour', 'fraiseuse', 'cnc', 'laser', 'enceinte', 'subwoofer',
+    'eclairage', 'lighting', 'led', 'poursuite', 'followspot', 'panneau',
+    'panel', 'cable', 'valise', 'case', 'coffre', 'treuil', 'winch',
+    'transpalette', 'pallet', 'etagere', 'shelving', 'bureau', 'desk',
+    'chaise', 'chair', 'table', 'armoire', 'cabinet', 'climatiseur',
+    'chauffage', 'heater', 'ventilateur', 'fan', 'aspirateur', 'vacuum',
+    'nettoyeur', 'washer', 'secheuse', 'dryer', 'refrigerateur', 'fridge',
+    'congelateur', 'freezer', 'four', 'oven', 'cuisiniere', 'televiseur',
+    'television', 'tv', 'acl', 'lcd', 'moniteur', 'monitor', 'egaliseur',
+    'equalizer', 'melangeur', 'mixer', 'switcher', 'commutateur', 'matrice',
+    'matrix', 'interface', 'convertisseur', 'converter', 'processeur',
+    'processor', 'lecteur', 'player', 'enregistreur', 'recorder',
+    'recepteur', 'receiver', 'emetteur', 'transmitter', 'controleur',
+    'controller', 'ampli', 'amp', 'casque', 'headset', 'ecouteur',
+    'headphone', 'megaphone', 'radio', 'visioconference', 'conference',
+    'teleprompteur', 'teleprompter', 'luminaire', 'lampe', 'lamp', 'fresnel',
+    'stroboscope', 'strobe', 'gradateur', 'dimmer', 'lyre', 'gobo', 'dmx',
+    'decoupe', 'leko', 'ellipsoidal',
+    'hdbaset', 'hdmi', 'rackmount', 'rack', 'lutrin', 'lectern', 'caisson',
+    'multipaire', 'pedalier', 'accrochage', 'rigging', 'piano', 'clavier',
+    'keyboard', 'guitare', 'guitar', 'bongo', 'metallophone', 'xylophone',
+    'glockenspiel', 'percussion', 'tambour', 'tambourin', 'tambourine',
+    'triangle', 'maraca', 'kalimba', 'cloche', 'instrument', 'roadcase',
+    'etui', 'boite', 'boitier', 'caisse', 'cablage', 'chariot', 'outillage',
+    'laptop', 'photocopieur', 'photocopier', 'copier', 'serveur', 'server',
+    'tablette', 'tablet', 'palette', 'rayonnage', 'conteneur', 'container',
+    'fournaise', 'furnace', 'lave vaisselle', 'dishwasher', 'friteuse',
+    'fryer', 'trancheuse', 'slicer', 'espresso', 'tondeuse', 'mower',
+    'souffleuse', 'snowblower', 'echelle', 'ladder', 'echafaudage',
+    'scaffold', 'chargeur', 'loader', 'excavatrice', 'excavator',
+    'bulldozer', 'niveleuse', 'grader', 'forklift'])
+EQUIPEMENT_LOCUTIONS = (r'\b(?:hauts? parleurs?|tetes? mobiles?|moving heads?|'
+                        r'porte voix|boules? miroirs?|mirror balls?|'
+                        r'effets? (?:lumineux|dj)|light effects?|'
+                        r'flight cases?|pallet jacks?|caisses? enregistreuses?|'
+                        r'chariots? elevateurs?|supports? mur(?:al|aux)|'
+                        r'supports? de toile|backdrop stands?|par b)\b')
+
+
 def categorie(titre):
-    t = sans_accent(titre)
-    if re.search(r'\b(camion|truck|auto|voiture|vehicule|remorque|trailer|fourgon|van|pickup|tracteur|loader|excavat|chariot elevateur|forklift|motoneige|vtt|bateau|boat)\b', t):
+    """Catégories existantes du site, variante prudente (2026-12-12) :
+    pluriels et vocabulaire élargis, ordre Véhicules -> Inventaire ->
+    Équipement inchangé, aucun objet déjà classé ne change de catégorie.
+    Chariot élévateur/excavatrice/chargeur = Équipement, comme les syndics."""
+    t = sans_accent(titre).replace('-', ' ')
+    if re.match(r'\s*(?:banc|tente|abri|drapeau|base(?: ronde)? pour mat)\b', t):
+        return 'Autre'
+    if re.search(VEHICULES, t):
         return 'Véhicules'
-    if re.search(r'\b(lot de|lot of|paquet|pack of|boite de|box of|quantite|assorti|assorted|inventaire|stock|marchandise)\b', t):
+    if re.search(INVENTAIRE, t):
         return 'Inventaire'
-    if re.search(r'\b(machine|moteur|motor|compresseur|compressor|soudeuse|welder|perceuse|drill|scie|saw|outil|tool|equipement|equipment|ecran|screen|haut-parleur|speaker|amplificateur|amplifier|console|micro|projecteur|projector|camera|ordinateur|computer|imprimante|printer|generatrice|generator|pompe|pump|convoyeur|conveyor|presse|tour|fraiseuse|cnc|laser|enceinte|subwoofer|eclairage|lighting|led|poursuite|followspot|panneau|panel|cable|valise|case|coffre|treuil|winch|transpalette|pallet|etagere|shelving|bureau|desk|chaise|chair|table|armoire|cabinet|climatiseur|chauffage|heater|ventilateur|fan|aspirateur|vacuum|nettoyeur|washer|secheuse|refrigerateur|fridge|congelateur|freezer|four|oven|cuisiniere)\b', t):
+    t = t.replace('source four', 'source')  # projecteur ETC, pas un four
+    if re.search(EQUIPEMENT, t) or re.search(EQUIPEMENT_LOCUTIONS, t):
         return 'Équipement et machinerie'
     return 'Autre'
 

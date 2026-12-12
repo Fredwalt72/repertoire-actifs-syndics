@@ -7,11 +7,12 @@ for o in offres:
     o.setdefault('typeVente', 'Vente de syndic')
 # Pilote encans (Continental) : objets sans prix, lien sortant seulement.
 # Fraîcheur : tout objet dont la date de fin est passée disparaît de la page.
-chemin_encans = os.path.join(BASE, 'encans.json')
-if os.path.exists(chemin_encans):
-    auj = datetime.date.today().isoformat()
-    offres += [o for o in json.load(open(chemin_encans, encoding='utf-8'))
-               if (o.get('dateLimite') or '9999') >= auj]
+auj = datetime.date.today().isoformat()
+for nom in ('encans.json', 'encans-vortex.json'):
+    chemin_encans = os.path.join(BASE, nom)
+    if os.path.exists(chemin_encans):
+        offres += [o for o in json.load(open(chemin_encans, encoding='utf-8'))
+                   if (o.get('dateLimite') or '9999') >= auj]
 data_js = json.dumps(offres, ensure_ascii=False)
 
 html = r'''<!DOCTYPE html>
