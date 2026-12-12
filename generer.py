@@ -8,7 +8,7 @@ for o in offres:
 # Pilote encans (Continental) : objets sans prix, lien sortant seulement.
 # Fraîcheur : tout objet dont la date de fin est passée disparaît de la page.
 auj = datetime.date.today().isoformat()
-for nom in ('encans.json', 'encans-vortex.json'):
+for nom in ('encans.json', 'encans-vortex.json', 'taxes.json'):
     chemin_encans = os.path.join(BASE, nom)
     if os.path.exists(chemin_encans):
         offres += [o for o in json.load(open(chemin_encans, encoding='utf-8'))
@@ -66,7 +66,7 @@ footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-
     <h1>Répertoire des actifs des syndics du Québec</h1>
     <p>Index des actifs présentement offerts en vente au Québec : ventes de syndics autorisés en insolvabilité et objets aux encans. Cherchez un objet, filtrez par type de vente, catégorie et région. Le prix et les conditions se trouvent chez le syndic ou l'encanteur, en cliquant. Mise à jour : __DATE__.</p>
   </header>
-  <div class="bandeau">🏛️ <b>Ventes pour taxes : bientôt ici.</b> Les ventes d'immeubles pour non-paiement de taxes ne sont pas encore affichées. Elles seront publiées ici dès que les municipalités et les MRC les auront affichées, surtout au printemps.</div>
+  <div class="bandeau">🏛️ <b>Ventes pour taxes.</b> Les quelques ventes déjà annoncées sont fichées ci-dessous, dans le filtre « Vente pour taxes ». Les listes d'immeubles ne sont pas encore affichées par les municipalités et les MRC ; elles seront publiées ici dès qu'elles les auront affichées, surtout au printemps.</div>
   <div class="filters">
     <label style="flex:1 1 100%">Que cherchez-vous ?<input id="f-q" type="search" placeholder="Ex. génératrice, compresseur, haut-parleur, camion…"></label>
     <label>Type de vente<select id="f-vente">
@@ -74,7 +74,7 @@ footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-
       <option value="Vente de syndic">Vente de syndic</option>
       <option value="Vente par encan">Vente par encan</option>
       <option value="Appel d'offres">Appel d'offres</option>
-      <option value="Vente pour taxes">Vente pour taxes (bientôt)</option>
+      <option value="Vente pour taxes">Vente pour taxes</option>
     </select></label>
     <label>Catégorie<select id="f-type"></select></label>
     <label>Région<select id="f-region"></select></label>
@@ -139,7 +139,7 @@ function render(){
     const j = jours(o.dateLimite);
     let dateBadge='';
     if(o.dateLimite){ const cls = j<=2?'badge urgent':(j<=7?'badge soon':'badge'); const lbl = j<0?'Date passée':(j===0?"Ferme aujourd'hui":(j===1?'Ferme demain':'Ferme dans '+j+' jours')); dateBadge='<span class="'+cls+'">Limite : '+fmtDate(o.dateLimite)+' — '+lbl+'</span>'; }
-    else { dateBadge='<span class="badge">Gré à gré — pas de date limite</span>'; }
+    else { dateBadge='<span class="badge">'+(o.typeVente==='Vente pour taxes'?'Date de vente à déterminer':'Gré à gré — pas de date limite')+'</span>'; }
     const lieu = [o.ville, o.region].filter(Boolean).join(' · ');
     const items = o.items || [];
     const isOpen = state.open.includes(idx);
@@ -150,10 +150,10 @@ function render(){
     }
     return '<div class="card"><h3>'+esc(o.titre)+'</h3>'
       +'<div class="badges"><span class="badge">'+esc(o.typeVente)+'</span><span class="badge">'+esc(o.type)+'</span>'+dateBadge+'</div>'
-      +'<div class="meta">'+(o.entreprise?'<b>'+esc(o.entreprise)+'</b><br>':'')+(lieu?esc(lieu)+'<br>':'')+(o.typeVente==='Vente par encan'?'Encanteur : ':'Syndic : ')+esc(o.syndic)+'</div>'
+      +(o.note?'<div class="meta">'+esc(o.note)+'</div>':'')+'<div class="meta">'+(o.entreprise?'<b>'+esc(o.entreprise)+'</b><br>':'')+(lieu?esc(lieu)+'<br>':'')+(o.typeVente==='Vente par encan'?'Encanteur : ':(o.typeVente==='Vente pour taxes'?'Municipalité / MRC : ':'Syndic : '))+esc(o.syndic)+'</div>'
       + itemsHtml
-      +'<div class="row"><div class="price">'+(o.typeVente==='Vente par encan'?'':(o.evaluation!=null?fmtPrix(o.evaluation):'—'))+'<small>'+(o.typeVente==='Vente par encan'?'Prix en cours chez l’encanteur':(o.evaluation!=null?'Évaluation du syndic':'Évaluation non publiée'))+'</small></div>'
-      +'<a class="btn" href="'+o.url+'" target="_blank" rel="noopener">'+(o.typeVente==='Vente par encan'?'Voir l’objet et le prix chez l’encanteur':'Voir l’offre chez le syndic')+'</a></div></div>';
+      +'<div class="row"><div class="price">'+(o.typeVente==='Vente par encan'?'':(o.evaluation!=null?fmtPrix(o.evaluation):'—'))+'<small>'+(o.typeVente==='Vente par encan'?'Prix en cours chez l’encanteur':(o.typeVente==='Vente pour taxes'?'Taxes dues dans l’avis officiel':(o.evaluation!=null?'Évaluation du syndic':'Évaluation non publiée')))+'</small></div>'
+      +'<a class="btn" href="'+o.url+'" target="_blank" rel="noopener">'+(o.typeVente==='Vente par encan'?'Voir l’objet et le prix chez l’encanteur':(o.typeVente==='Vente pour taxes'?'Voir l’avis officiel':'Voir l’offre chez le syndic'))+'</a></div></div>';
   }).join('');
   if(list.length>affiches.length){ el.innerHTML += '<div style="text-align:center;margin:14px 0"><button type="button" class="itemsbtn" id="plus" style="padding:12px 22px;font-size:15px">Afficher plus de résultats ('+(list.length-affiches.length)+' restants)</button></div>';
     document.getElementById('plus').addEventListener('click', ()=>{ state.limite+=50; render(); }); }
