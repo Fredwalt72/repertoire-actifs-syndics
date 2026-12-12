@@ -3,6 +3,15 @@ import json, datetime
 import os
 BASE = os.path.dirname(os.path.abspath(__file__))
 offres = json.load(open(os.path.join(BASE, 'offres.json'), encoding='utf-8'))
+for o in offres:
+    o.setdefault('typeVente', 'Vente de syndic')
+# Pilote encans (Continental) : objets sans prix, lien sortant seulement.
+# Fraîcheur : tout objet dont la date de fin est passée disparaît de la page.
+chemin_encans = os.path.join(BASE, 'encans.json')
+if os.path.exists(chemin_encans):
+    auj = datetime.date.today().isoformat()
+    offres += [o for o in json.load(open(chemin_encans, encoding='utf-8'))
+               if (o.get('dateLimite') or '9999') >= auj]
 data_js = json.dumps(offres, ensure_ascii=False)
 
 html = r'''<!DOCTYPE html>
@@ -52,12 +61,19 @@ footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-
 <div class="wrap">
   <header>
     <h1>Répertoire des actifs des syndics du Québec</h1>
-    <p>Index des actifs présentement offerts en vente par les syndics autorisés en insolvabilité au Québec. Le détail complet de chaque offre — documents, conditions et soumission — se trouve sur le site du syndic responsable. Mise à jour : __DATE__.</p>
+    <p>Index des actifs présentement offerts en vente au Québec : ventes de syndics autorisés en insolvabilité et objets aux encans. Cherchez un objet, filtrez par type de vente, catégorie et région. Le prix et les conditions se trouvent chez le syndic ou l'encanteur, en cliquant. Mise à jour : __DATE__.</p>
   </header>
   <div class="filters">
-    <label>Type de bien<select id="f-type"></select></label>
+    <label style="flex:1 1 100%">Que cherchez-vous ?<input id="f-q" type="search" placeholder="Ex. génératrice, compresseur, haut-parleur, camion…"></label>
+    <label>Type de vente<select id="f-vente">
+      <option value="">Tous les types de vente</option>
+      <option value="Vente de syndic">Vente de syndic</option>
+      <option value="Vente par encan">Vente par encan</option>
+      <option value="Appel d'offres">Appel d'offres</option>
+    </select></label>
+    <label>Catégorie<select id="f-type"></select></label>
     <label>Région<select id="f-region"></select></label>
-    <label>Syndic<select id="f-syndic"></select></label>
+    <label>Syndic / encanteur<select id="f-syndic"></select></label>
     <label>Évaluation<select id="f-eval">
       <option value="">Toutes</option><option value="np">Non publiée</option>
       <option value="a">Moins de 25 000 $</option><option value="b">25 000 $ à 100 000 $</option>
@@ -68,30 +84,30 @@ footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-
       <option value="desc">Évaluation (la plus élevée)</option>
       <option value="asc">Évaluation (la plus basse)</option>
     </select></label>
-    <label>Mot-clé<input id="f-q" type="text" placeholder="Ex. génératrice, compresseur, TigerCat…"></label>
   </div>
   <div class="count" id="count"></div>
   <div id="list"></div>
   <footer>
-    Ce répertoire est un index de recherche : il regroupe des renseignements publiés par les syndics et pointe vers leurs offres officielles. Il ne vend rien et ne remplace pas les documents du syndic. Les biens sont vendus selon les conditions de chaque syndic, habituellement « tels quels, sans garantie ». Vérifiez toujours la date limite et les conditions sur la page du syndic avant de soumissionner.
+    Ce répertoire est un index de recherche : il regroupe des renseignements publiés par les syndics et les encanteurs et pointe vers leurs offres officielles. Il ne vend rien, n'affiche aucun prix d'encan et ne remplace pas les documents du vendeur. Les biens sont vendus selon les conditions de chaque syndic ou encanteur, habituellement « tels quels, sans garantie ». Vérifiez toujours la date limite et les conditions sur la page officielle avant de soumissionner ou de miser.
   </footer>
 </div>
 <script>
 const OFFRES = __DATA__;
 const AUJ = new Date(); AUJ.setHours(0,0,0,0);
 const MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
-const state = {type:'', region:'', syndic:'', eval:'', tri:'date', q:'', open:[]};
+const state = {type:'', region:'', syndic:'', eval:'', tri:'date', q:'', vente:'', open:[], limite:50};
 function fmtDate(iso){ if(!iso) return null; const d=new Date(iso+'T00:00:00'); return d.getDate()+' '+MOIS[d.getMonth()]+' '+d.getFullYear(); }
 function jours(iso){ if(!iso) return null; return Math.round((new Date(iso+'T00:00:00')-AUJ)/86400000); }
 function fmtPrix(n){ return n==null?null:n.toLocaleString('fr-CA')+' $'; }
 function uniq(key){ return [...new Set(OFFRES.map(o=>o[key]).filter(Boolean))].sort(); }
 function fillSelect(id, vals, allLabel){ const s=document.getElementById(id); s.innerHTML='<option value="">'+allLabel+'</option>'+vals.map(v=>'<option value="'+v+'">'+v+'</option>').join(''); }
-fillSelect('f-type', uniq('type'), 'Tous les types');
+fillSelect('f-type', uniq('type'), 'Toutes les catégories');
 fillSelect('f-region', uniq('region'), 'Toutes les régions');
-fillSelect('f-syndic', uniq('syndic'), 'Tous les syndics');
+fillSelect('f-syndic', uniq('syndic'), 'Tous');
 function esc(s){ return (s==null?'':String(s)).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
 function render(){
   let list = OFFRES.map((o,i)=>({o:o, idx:i})).filter(({o})=>{
+    if(state.vente && o.typeVente!==state.vente) return false;
     if(state.type && o.type!==state.type) return false;
     if(state.region && o.region!==state.region) return false;
     if(state.syndic && o.syndic!==state.syndic) return false;
@@ -102,7 +118,7 @@ function render(){
       if(state.eval==='c' && !(o.evaluation!==null && o.evaluation>=100000 && o.evaluation<=500000)) return false;
       if(state.eval==='d' && !(o.evaluation!==null && o.evaluation>500000)) return false;
     }
-    if(state.q){ const hay=((o.titre||'')+' '+(o.entreprise||'')+' '+(o.ville||'')+' '+(o.syndic||'')+' '+((o.items||[]).join(' '))).toLowerCase(); if(!hay.includes(state.q.toLowerCase())) return false; }
+    if(state.q){ const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(); const hay=norm((o.titre||'')+' '+(o.entreprise||'')+' '+(o.ville||'')+' '+(o.syndic||'')+' '+(o.type||'')+' '+((o.items||[]).join(' '))); if(!state.q.split(/\s+/).every(w=>hay.includes(norm(w)))) return false; }
     return true;
   });
   list.sort((x,y)=>{ const a=x.o, b=y.o;
@@ -110,10 +126,11 @@ function render(){
     if(state.tri==='asc') return (a.evaluation==null?Infinity:a.evaluation)-(b.evaluation==null?Infinity:b.evaluation);
     const da=a.dateLimite||'9999', db=b.dateLimite||'9999'; return da<db?-1:da>db?1:0;
   });
-  document.getElementById('count').textContent = list.length+' lot'+(list.length>1?'s':'')+' affiché'+(list.length>1?'s':'')+' sur '+OFFRES.length+' ouverts au Québec';
+  const affiches = list.slice(0, state.limite);
+  document.getElementById('count').textContent = list.length+' résultat'+(list.length>1?'s':'')+' sur '+OFFRES.length+' fiches ouvertes au Québec'+(list.length>affiches.length?' — '+affiches.length+' affichés':'');
   const el = document.getElementById('list');
   if(!list.length){ el.innerHTML='<div class="empty">Aucun lot ne correspond à ces critères.</div>'; return; }
-  el.innerHTML = list.map(({o, idx})=>{
+  el.innerHTML = affiches.map(({o, idx})=>{
     const j = jours(o.dateLimite);
     let dateBadge='';
     if(o.dateLimite){ const cls = j<=2?'badge urgent':(j<=7?'badge soon':'badge'); const lbl = j<0?'Date passée':(j===0?"Ferme aujourd'hui":(j===1?'Ferme demain':'Ferme dans '+j+' jours')); dateBadge='<span class="'+cls+'">Limite : '+fmtDate(o.dateLimite)+' — '+lbl+'</span>'; }
@@ -127,12 +144,14 @@ function render(){
         + (isOpen ? '<ul class="items">'+items.map(it=>'<li>'+esc(it)+'</li>').join('')+'</ul>' : '') + '</div>';
     }
     return '<div class="card"><h3>'+esc(o.titre)+'</h3>'
-      +'<div class="badges"><span class="badge">'+esc(o.type)+'</span><span class="badge">'+esc(o.mode)+'</span>'+dateBadge+'</div>'
-      +'<div class="meta">'+(o.entreprise?'<b>'+esc(o.entreprise)+'</b><br>':'')+(lieu?esc(lieu)+'<br>':'')+'Syndic : '+esc(o.syndic)+'</div>'
+      +'<div class="badges"><span class="badge">'+esc(o.typeVente)+'</span><span class="badge">'+esc(o.type)+'</span>'+dateBadge+'</div>'
+      +'<div class="meta">'+(o.entreprise?'<b>'+esc(o.entreprise)+'</b><br>':'')+(lieu?esc(lieu)+'<br>':'')+(o.typeVente==='Vente par encan'?'Encanteur : ':'Syndic : ')+esc(o.syndic)+'</div>'
       + itemsHtml
-      +'<div class="row"><div class="price">'+(o.evaluation!=null?fmtPrix(o.evaluation):'—')+'<small>'+(o.evaluation!=null?'Évaluation du syndic':'Évaluation non publiée')+'</small></div>'
-      +'<a class="btn" href="'+o.url+'" target="_blank" rel="noopener">Voir l’offre chez le syndic</a></div></div>';
+      +'<div class="row"><div class="price">'+(o.typeVente==='Vente par encan'?'':(o.evaluation!=null?fmtPrix(o.evaluation):'—'))+'<small>'+(o.typeVente==='Vente par encan'?'Prix en cours chez l’encanteur':(o.evaluation!=null?'Évaluation du syndic':'Évaluation non publiée'))+'</small></div>'
+      +'<a class="btn" href="'+o.url+'" target="_blank" rel="noopener">'+(o.typeVente==='Vente par encan'?'Voir l’objet et le prix chez l’encanteur':'Voir l’offre chez le syndic')+'</a></div></div>';
   }).join('');
+  if(list.length>affiches.length){ el.innerHTML += '<div style="text-align:center;margin:14px 0"><button type="button" class="itemsbtn" id="plus" style="padding:12px 22px;font-size:15px">Afficher plus de résultats ('+(list.length-affiches.length)+' restants)</button></div>';
+    document.getElementById('plus').addEventListener('click', ()=>{ state.limite+=50; render(); }); }
   el.querySelectorAll('[data-toggle]').forEach(btn=>{
     btn.addEventListener('click', ()=>{
       const i = parseInt(btn.getAttribute('data-toggle'), 10);
@@ -142,12 +161,13 @@ function render(){
     });
   });
 }
-document.getElementById('f-type').addEventListener('change', e=>{ state.type=e.target.value; render(); });
-document.getElementById('f-region').addEventListener('change', e=>{ state.region=e.target.value; render(); });
-document.getElementById('f-syndic').addEventListener('change', e=>{ state.syndic=e.target.value; render(); });
-document.getElementById('f-eval').addEventListener('change', e=>{ state.eval=e.target.value; render(); });
-document.getElementById('f-tri').addEventListener('change', e=>{ state.tri=e.target.value; render(); });
-document.getElementById('f-q').addEventListener('input', e=>{ state.q=e.target.value; render(); });
+document.getElementById('f-vente').addEventListener('change', e=>{ state.vente=e.target.value; state.limite=50; render(); });
+document.getElementById('f-type').addEventListener('change', e=>{ state.type=e.target.value; state.limite=50; render(); });
+document.getElementById('f-region').addEventListener('change', e=>{ state.region=e.target.value; state.limite=50; render(); });
+document.getElementById('f-syndic').addEventListener('change', e=>{ state.syndic=e.target.value; state.limite=50; render(); });
+document.getElementById('f-eval').addEventListener('change', e=>{ state.eval=e.target.value; state.limite=50; render(); });
+document.getElementById('f-tri').addEventListener('change', e=>{ state.tri=e.target.value; state.limite=50; render(); });
+document.getElementById('f-q').addEventListener('input', e=>{ state.q=e.target.value; state.limite=50; render(); });
 render();
 </script>
 </body>
