@@ -115,102 +115,6 @@
     "items": []
   },
   {
-    "dateLimite": "2026-12-14",
-    "entreprise": "Induktion Géothermie inc.",
-    "evaluation": 61500,
-    "mode": "Appel d'offres",
-    "region": "Capitale-Nationale",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Équipement, outillage et marchandises",
-    "type": "Équipement et machinerie",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/equipement-outillage-et-marchandises/",
-    "ville": "Québec",
-    "items": [
-      "Pompes assorties, compresseurs d'air portatifs, récupératrice de fréon, génératrice portative, balances de réfrigérant, détecteurs de fuites de réfrigérant, perceuses à batterie, scies assorties, manomètres, niveaux lasers, banc de scie, marteaux perforateurs électriques",
-      "Escabeaux, échelles, chariots, étagères, outils manuels, trépieds, extincteurs, portatifs, coffres assortis",
-      "Raccords, coudes et tuyauterie en cuivre",
-      "Raccords et quincaillerie en acier et en fonte",
-      "Thermostats intelligents, contrôles électriques, éléments chauffants, câblage et fils électriques",
-      "Raccords et tuyauterie en PVC",
-      "Quincaillerie de ventilation et de géothermie"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-14",
-    "entreprise": "Induktion Géothermie inc.",
-    "evaluation": 4500,
-    "mode": "Appel d'offres",
-    "region": "Capitale-Nationale",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Conteneur maritime, 20 pieds et incluant des conduits pour ventilation",
-    "type": "Équipement et machinerie",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/conteneur-maritime-20-pieds-et-incluant-des-conduits-pour-ventilation/",
-    "ville": "Québec",
-    "items": [
-      "Conteneur maritime 20 pieds",
-      "Conduits pour ventilation"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-14",
-    "entreprise": "Induktion Géothermie inc.",
-    "evaluation": 7000,
-    "mode": "Appel d'offres",
-    "region": "Capitale-Nationale",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Remorque plateforme Laroche, 8 pi x 20 pi, 2 essieux avec bobine d'environ 3 000 pieds de tuyaux géothermiques",
-    "type": "Véhicules",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/remorque-plateforme-laroche-8-x-20-2-essieux-avec-bobine-denviron-3000-pieds-de-tuyaux-geothermiques/",
-    "ville": "Québec",
-    "items": [
-      "Remorque plateforme Laroche 8 pi x 20 pi, 2 essieux",
-      "Bobine d'environ 3 000 pieds de tuyaux géothermiques"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-14",
-    "entreprise": "Induktion Géothermie inc.",
-    "evaluation": 6500,
-    "mode": "Appel d'offres",
-    "region": "Capitale-Nationale",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Remorque fermée Idéal Cargo, 7 pieds x 14 pieds",
-    "type": "Véhicules",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/remorque-fermee-ideal-cargo-7-pieds-x-14-pieds/",
-    "ville": "Québec",
-    "items": [
-      "Remorque fermée Idéal Cargo 7 pi x 14 pi"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-14",
-    "entreprise": "Induktion Géothermie inc.",
-    "evaluation": 15000,
-    "mode": "Appel d'offres",
-    "region": "Capitale-Nationale",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Mobilier de bureau et matériel informatique",
-    "type": "Autre",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/mobilier-de-bureau-et-materiel-informatique/",
-    "ville": "Québec",
-    "items": []
-  },
-  {
-    "dateLimite": "2026-12-14",
-    "entreprise": "Induktion Géothermie inc.",
-    "evaluation": 5000,
-    "mode": "Appel d'offres",
-    "region": "Capitale-Nationale",
-    "syndic": "Raymond Chabot inc.",
-    "titre": "Ensemble d'environ 13 ordinateurs portables Lenovo",
-    "type": "Équipement et machinerie",
-    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/ensemble-denviron-13-ordinateurs-portables-lenovo/",
-    "ville": "Québec",
-    "items": [
-      "Environ 13 ordinateurs portables Lenovo"
-    ]
-  },
-  {
     "dateLimite": null,
     "entreprise": null,
     "evaluation": 1195000,
@@ -501,7 +405,7 @@
     ]
   },
   {
-    "dateLimite": null,
+    "dateLimite": "2026-12-22",
     "entreprise": "Sucettes Arcs-en-ciel inc.",
     "evaluation": null,
     "mode": "Appel d'offres",
@@ -516,7 +420,7 @@
     ]
   },
   {
-    "dateLimite": null,
+    "dateLimite": "2026-12-22",
     "entreprise": "Sucettes Arcs-en-ciel inc.",
     "evaluation": null,
     "mode": "Appel d'offres",
@@ -529,7 +433,7 @@
     "items": []
   },
   {
-    "dateLimite": null,
+    "dateLimite": "2026-12-22",
     "entreprise": "Sucettes Arcs-en-ciel inc.",
     "evaluation": null,
     "mode": "Appel d'offres",
@@ -542,7 +446,7 @@
     "items": []
   },
   {
-    "dateLimite": null,
+    "dateLimite": "2026-12-22",
     "entreprise": "Sucettes Arcs-en-ciel inc.",
     "evaluation": null,
     "mode": "Appel d'offres",
@@ -706,54 +610,6 @@
     ]
   },
   {
-    "dateLimite": "2026-12-14",
-    "entreprise": "Évasio, Jeux d'évasions inc.",
-    "evaluation": 170300,
-    "mode": "Appel d'offres",
-    "region": "Montérégie",
-    "syndic": "Fiset & Associés Syndic inc.",
-    "titre": "Aménagements de trois salles de jeux et accessoires — lot 1 (Évasio, Brossard)",
-    "type": "Fonds de commerce",
-    "url": "https://groupesis.ca/wp-content/uploads/2026/12/DEMANDE-DE-SOUMISSIONS-EVASIONS-JEUX-DEVASIONS-INC-08-12-26-1.pdf",
-    "ville": "Brossard",
-    "items": [
-      "Droits dans les aménagements de trois salles de jeux, incluant les accessoires"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-14",
-    "entreprise": "Évasio, Jeux d'évasions inc.",
-    "evaluation": 4700,
-    "mode": "Appel d'offres",
-    "region": "Montérégie",
-    "syndic": "Fiset & Associés Syndic inc.",
-    "titre": "Mobilier de bureau et matériel informatique — lot 2 (Évasio, Brossard)",
-    "type": "Autre",
-    "url": "https://groupesis.ca/wp-content/uploads/2026/12/DEMANDE-DE-SOUMISSIONS-EVASIONS-JEUX-DEVASIONS-INC-08-12-26-1.pdf",
-    "ville": "Brossard",
-    "items": [
-      "Mobilier de bureau",
-      "Matériel informatique"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-14",
-    "entreprise": "Évasio, Jeux d'évasions inc.",
-    "evaluation": 1,
-    "mode": "Appel d'offres",
-    "region": "Montérégie",
-    "syndic": "Fiset & Associés Syndic inc.",
-    "titre": "Achalandage et propriété intellectuelle — lot 3 (Évasio, Brossard)",
-    "type": "Fonds de commerce",
-    "url": "https://groupesis.ca/wp-content/uploads/2026/12/DEMANDE-DE-SOUMISSIONS-EVASIONS-JEUX-DEVASIONS-INC-08-12-26-1.pdf",
-    "ville": "Brossard",
-    "items": [
-      "Droits du syndic",
-      "Achalandage",
-      "Propriété intellectuelle"
-    ]
-  },
-  {
     "dateLimite": "2027-01-11",
     "entreprise": "Ferme Tournevent inc. et 9273-5877 Québec inc.",
     "evaluation": 2521200,
@@ -889,6 +745,81 @@
       "Marques de commerce",
       "Site web transactionnel",
       "Numéros de téléphone"
+    ]
+  },
+  {
+    "dateLimite": "2026-12-22",
+    "entreprise": "9437-0368 Québec inc. (Aire Base)",
+    "evaluation": 3000,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Louis Langevin inc.",
+    "titre": "Monte-charge mobile Genie SLC-18, 18 pi — lot 1 (Aire Base, Longueuil)",
+    "type": "Équipement et machinerie",
+    "url": "https://groupesis.ca/wp-content/uploads/2026/12/Demande-de-soumission-privee-11-decembre-2026.pdf",
+    "ville": "Longueuil",
+    "items": [
+      "Monte-charge mobile en métal, 18 pi, mât 3 sections, marque Genie, modèle SLC-18"
+    ]
+  },
+  {
+    "dateLimite": "2026-12-22",
+    "entreprise": "9437-0368 Québec inc. (Aire Base)",
+    "evaluation": 3500,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Louis Langevin inc.",
+    "titre": "Monte-charge mobile Genie SLC-18 avec treuil électrique Champion — lot 2 (Aire Base, Longueuil)",
+    "type": "Équipement et machinerie",
+    "url": "https://groupesis.ca/wp-content/uploads/2026/12/Demande-de-soumission-privee-11-decembre-2026.pdf",
+    "ville": "Longueuil",
+    "items": [
+      "Monte-charge mobile en métal, 18 pi, mât 3 sections avec treuil électrique Champion, marque Genie, modèle SLC-18"
+    ]
+  },
+  {
+    "dateLimite": "2026-12-22",
+    "entreprise": "9437-0368 Québec inc. (Aire Base)",
+    "evaluation": 12000,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Louis Langevin inc.",
+    "titre": "Camionnette Ram 1500 4x4 2012 — lot 3 (Aire Base, Longueuil)",
+    "type": "Véhicules",
+    "url": "https://groupesis.ca/wp-content/uploads/2026/12/Demande-de-soumission-privee-11-decembre-2026.pdf",
+    "ville": "Longueuil",
+    "items": [
+      "Camionnette 4x4, marque Ram, modèle 1500, année 2012"
+    ]
+  },
+  {
+    "dateLimite": "2026-12-22",
+    "entreprise": "9437-0368 Québec inc. (Aire Base)",
+    "evaluation": 4000,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Louis Langevin inc.",
+    "titre": "2 toits rigides pour Jeep — lot 4 (Aire Base, Longueuil)",
+    "type": "Autre",
+    "url": "https://groupesis.ca/wp-content/uploads/2026/12/Demande-de-soumission-privee-11-decembre-2026.pdf",
+    "ville": "Longueuil",
+    "items": [
+      "2 toits rigides pour Jeep"
+    ]
+  },
+  {
+    "dateLimite": "2026-12-22",
+    "entreprise": "9437-0368 Québec inc. (Aire Base)",
+    "evaluation": 7500,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Louis Langevin inc.",
+    "titre": "10 toits souples pour Jeep — lot 5 (Aire Base, Longueuil)",
+    "type": "Autre",
+    "url": "https://groupesis.ca/wp-content/uploads/2026/12/Demande-de-soumission-privee-11-decembre-2026.pdf",
+    "ville": "Longueuil",
+    "items": [
+      "10 toits souples pour Jeep"
     ]
   }
 ]
