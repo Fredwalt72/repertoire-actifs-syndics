@@ -197,8 +197,11 @@ function render(){
       +'<div class="row"><div class="price">'+(o.typeVente==='Vente par encan'?'':(o.evaluation!=null?fmtPrix(o.evaluation):'—'))+'<small>'+(o.typeVente==='Vente par encan'?'Prix en cours chez l’encanteur':(o.typeVente==='Vente pour taxes'?'Taxes dues dans l’avis officiel':(o.evaluation!=null?'Évaluation du syndic':'Évaluation non publiée')))+'</small></div>'
       +'<a class="btn" href="'+o.url+'" target="_blank" rel="noopener">'+(o.typeVente==='Vente par encan'?'Voir l’objet et le prix chez l’encanteur':(o.typeVente==='Vente pour taxes'?'Voir l’avis officiel':'Voir l’offre chez le syndic'))+'</a></div></div>';
   }).join('');
-  if(list.length>affiches.length){ el.innerHTML += '<div style="text-align:center;margin:14px 0"><button type="button" class="itemsbtn" id="plus" style="padding:12px 22px;font-size:15px">Afficher plus de résultats ('+(list.length-affiches.length)+' restants)</button></div>';
-    document.getElementById('plus').addEventListener('click', ()=>{ state.limite+=50; render(); }); }
+  if(window.__obsPlus){ window.__obsPlus.disconnect(); window.__obsPlus=null; }
+  if(list.length>affiches.length){ el.innerHTML += '<div style="text-align:center;margin:14px 0"><button type="button" class="itemsbtn" id="plus" style="padding:12px 22px;font-size:15px">Afficher plus de résultats ('+(list.length-affiches.length)+' restants)</button><div id="sentinelle" style="height:1px"></div></div>';
+    const chargerPlus=()=>{ if(window.__chargementPlus) return; window.__chargementPlus=true; const b=document.getElementById('plus'); if(b) b.textContent='Chargement…'; setTimeout(()=>{ state.limite+=50; window.__chargementPlus=false; render(); }, 250); };
+    document.getElementById('plus').addEventListener('click', chargerPlus);
+    if('IntersectionObserver' in window){ window.__obsPlus=new IntersectionObserver(entrees=>{ if(entrees.some(e=>e.isIntersecting)) chargerPlus(); }, {rootMargin:'600px'}); window.__obsPlus.observe(document.getElementById('sentinelle')); } }
   el.querySelectorAll('[data-toggle]').forEach(btn=>{
     btn.addEventListener('click', ()=>{
       const i = parseInt(btn.getAttribute('data-toggle'), 10);
