@@ -73,6 +73,9 @@ ul.items{margin:8px 0 2px;padding-left:20px;font-size:13px;line-height:1.55}
 footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-top:1px solid var(--border);padding-top:14px}
 .alertes{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;margin:0 0 14px}
 .alertes h2{margin:0 0 6px;font-size:17px}
+.alertes .bascule{width:100%;text-align:left;background:none;color:var(--text);padding:2px 0;font-size:16px}
+.alertes .bascule small{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:3px}
+#al-corps{margin-top:12px}
 .alertes p{margin:0 0 10px;font-size:14px;line-height:1.55;color:var(--muted)}
 .alertes label{display:flex;flex-direction:column;gap:3px;font-size:11px;color:var(--muted)}
 .alertes input,.alertes select{padding:9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);font-size:14px;width:100%}
@@ -99,8 +102,9 @@ footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-
   </header>
   <div class="bandeau">🏛️ <b>Ventes pour taxes.</b> Les quelques ventes déjà annoncées sont fichées ci-dessous, dans le filtre « Vente pour taxes ». Les listes d'immeubles ne sont pas encore affichées par les municipalités et les MRC ; elles seront publiées ici dès qu'elles les auront affichées, surtout au printemps.</div>
   <section class="alertes" id="alertes">
-    <h2>🔔 Recevez les nouveaux lots par courriel</h2>
-    <p>Choisissez vos critères — mot-clé, catégorie, région, type de vente — et on vous écrit <b>seulement quand un nouveau lot touche vos critères</b>. Au plus <b>un courriel par jour</b>, du lundi au vendredi, tout regroupé. Aucun compte à créer : votre courriel suffit. Vous pouvez ajouter plusieurs recherches sous la même inscription, modifier vos critères en tout temps par le lien dans chaque courriel, et vous désinscrire en un clic. Déjà inscrit? Resoumettez le formulaire avec le même courriel : votre inscription sera mise à jour, sans doublon.</p>
+    <button type="button" class="bascule" id="al-bascule" aria-expanded="false">🔔 Recevoir les nouveaux lots par courriel ▸<small>Alertes gratuites selon vos critères, au plus un courriel par jour. Touchez pour vous inscrire.</small></button>
+    <div id="al-corps" hidden>
+    <p>Choisissez vos critères et on vous écrit <b>seulement quand un nouveau lot les touche</b>, du lundi au vendredi, tout regroupé. Aucun compte à créer. Plusieurs recherches possibles sous la même inscription; modification et désinscription en un clic dans chaque courriel. Déjà inscrit? Resoumettez avec le même courriel : votre inscription sera mise à jour, sans doublon.</p>
     <label>Votre courriel<input id="al-email" type="email" autocomplete="email" placeholder="vous@exemple.ca"></label>
     <div id="al-recherches"></div>
     <button type="button" class="secondaire" id="al-ajouter">+ Ajouter une recherche</button>
@@ -108,6 +112,7 @@ footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-
     <label class="consent"><input id="al-consent" type="checkbox"><span>J'accepte de recevoir par courriel les alertes d'adjuger.ca selon mes critères. Je pourrai me désinscrire en un clic dans chaque courriel.</span></label>
     <button type="button" id="al-envoyer">M'inscrire aux alertes</button>
     <div id="al-msg" role="status"></div>
+    </div>
   </section>
   <div class="filters">
     <label style="flex:1 1 100%">Que cherchez-vous ?<input id="f-q" type="search" placeholder="Ex. génératrice, compresseur, haut-parleur, camion…"></label>
@@ -238,6 +243,13 @@ function alBloc(i){
   return div;
 }
 function alRenumeroter(){ document.querySelectorAll('#al-recherches .recherche b').forEach((b,i)=>b.textContent='Recherche '+(i+1)); }
+document.getElementById('al-bascule').addEventListener('click',()=>{
+  const corps=document.getElementById('al-corps');
+  const ouvert=corps.hidden;
+  corps.hidden=!ouvert;
+  document.getElementById('al-bascule').setAttribute('aria-expanded', ouvert?'true':'false');
+  document.getElementById('al-bascule').firstChild.textContent=ouvert?'🔔 Recevoir les nouveaux lots par courriel ▾':'🔔 Recevoir les nouveaux lots par courriel ▸';
+});
 const alConteneur=document.getElementById('al-recherches');
 alConteneur.appendChild(alBloc(0));
 document.getElementById('al-ajouter').addEventListener('click',()=>{
