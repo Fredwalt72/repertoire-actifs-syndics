@@ -21,14 +21,14 @@ html = r'''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Encans, faillites et ventes pour taxes au Québec — adjuger.ca</title>
-<meta name="description" content="Encans, ventes de syndics de faillite et ventes pour taxes au Québec, regroupés au même endroit : immeubles, terrains, fonds de commerce, équipements, véhicules et objets aux encans. Liens vers les offres officielles des syndics et des encanteurs.">
+<meta name="description" content="Encans, ventes de syndics de faillite et ventes pour taxes au Québec, regroupés au même endroit : immeubles, terrains, fonds de commerce, équipements, véhicules et objets aux encans. Mis à jour chaque jour ouvrable, avec liens vers les offres officielles des syndics et des encanteurs.">
 <link rel="canonical" href="https://adjuger.ca/">
 <link rel="icon" type="image/png" href="/logo.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="adjuger.ca">
 <meta property="og:title" content="adjuger.ca — les encans et faillites du Québec, au même endroit">
-<meta property="og:description" content="__NB__ fiches : objets aux encans, actifs de faillite vendus par les syndics et ventes pour taxes, partout au Québec. Cherchez un objet, cliquez, et vous arrivez chez le syndic ou l'encanteur.">
+<meta property="og:description" content="__NB__ fiches : objets aux encans, actifs de faillite vendus par les syndics et ventes pour taxes, partout au Québec. Cherchez un objet, cliquez, et vous arrivez chez le syndic ou l'encanteur. Mis à jour chaque jour ouvrable.">
 <meta property="og:url" content="https://adjuger.ca/">
 <meta property="og:locale" content="fr_CA">
 <meta property="og:image" content="https://adjuger.ca/og-image.png">
