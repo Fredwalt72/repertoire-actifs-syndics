@@ -71,6 +71,21 @@ ul.items{margin:8px 0 2px;padding-left:20px;font-size:13px;line-height:1.55}
 .bandeau{background:#fff3d6;border:1px solid #e3b341;color:#5b4300;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.5;margin:0 0 14px}
 @media (prefers-color-scheme:dark){.bandeau{background:#3a2f10;border-color:#8a6d1f;color:#f3d98b}}
 footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-top:1px solid var(--border);padding-top:14px}
+.alertes{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;margin:0 0 14px}
+.alertes h2{margin:0 0 6px;font-size:17px}
+.alertes p{margin:0 0 10px;font-size:14px;line-height:1.55;color:var(--muted)}
+.alertes label{display:flex;flex-direction:column;gap:3px;font-size:11px;color:var(--muted)}
+.alertes input,.alertes select{padding:9px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);font-size:14px;width:100%}
+.alertes .recherche{border:1px solid var(--border);border-radius:10px;padding:12px;margin:10px 0;background:var(--muted-bg)}
+.alertes .recherche b{font-size:13px}
+.alertes .grille{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+@media (max-width:560px){.alertes .grille{grid-template-columns:1fr}}
+.alertes .consent{display:flex;flex-direction:row;gap:8px;align-items:flex-start;font-size:13px;color:var(--text);margin:12px 0}
+.alertes .consent input{width:auto;margin-top:2px}
+.alertes button{padding:11px 18px;border-radius:8px;border:0;background:var(--accent);color:var(--on-accent);font-size:14px;font-weight:600;cursor:pointer}
+.alertes button.secondaire{background:var(--muted-bg);color:var(--text);border:1px solid var(--border);padding:8px 13px}
+.alertes .retirer{background:none;border:0;color:#c0392b;cursor:pointer;padding:6px 0 0;font-size:13px}
+#al-msg{margin-top:12px;font-size:14px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -83,6 +98,17 @@ footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-
     </div>
   </header>
   <div class="bandeau">🏛️ <b>Ventes pour taxes.</b> Les quelques ventes déjà annoncées sont fichées ci-dessous, dans le filtre « Vente pour taxes ». Les listes d'immeubles ne sont pas encore affichées par les municipalités et les MRC ; elles seront publiées ici dès qu'elles les auront affichées, surtout au printemps.</div>
+  <section class="alertes" id="alertes">
+    <h2>🔔 Recevez les nouveaux lots par courriel</h2>
+    <p>Choisissez vos critères — mot-clé, catégorie, région, type de vente — et on vous écrit <b>seulement quand un nouveau lot touche vos critères</b>. Au plus <b>un courriel par jour</b>, du lundi au vendredi, tout regroupé. Aucun compte à créer : votre courriel suffit. Vous pouvez ajouter plusieurs recherches sous la même inscription, modifier vos critères en tout temps par le lien dans chaque courriel, et vous désinscrire en un clic. Déjà inscrit? Resoumettez le formulaire avec le même courriel : votre inscription sera mise à jour, sans doublon.</p>
+    <label>Votre courriel<input id="al-email" type="email" autocomplete="email" placeholder="vous@exemple.ca"></label>
+    <div id="al-recherches"></div>
+    <button type="button" class="secondaire" id="al-ajouter">+ Ajouter une recherche</button>
+    <input id="al-site-web" type="text" name="site_web" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+    <label class="consent"><input id="al-consent" type="checkbox"><span>J'accepte de recevoir par courriel les alertes d'adjuger.ca selon mes critères. Je pourrai me désinscrire en un clic dans chaque courriel.</span></label>
+    <button type="button" id="al-envoyer">M'inscrire aux alertes</button>
+    <div id="al-msg" role="status"></div>
+  </section>
   <div class="filters">
     <label style="flex:1 1 100%">Que cherchez-vous ?<input id="f-q" type="search" placeholder="Ex. génératrice, compresseur, haut-parleur, camion…"></label>
     <label>Type de vente<select id="f-vente">
@@ -190,6 +216,53 @@ document.getElementById('f-eval').addEventListener('change', e=>{ state.eval=e.t
 document.getElementById('f-tri').addEventListener('change', e=>{ state.tri=e.target.value; state.limite=50; render(); });
 document.getElementById('f-q').addEventListener('input', e=>{ state.q=e.target.value; state.limite=50; render(); });
 render();
+
+// --- Alertes courriel par critères (Worker adjuger-alertes, 2026-12-13) ---
+const AL_CATEGORIES = ['','Immeuble résidentiel','Immeuble commercial ou industriel','Immeuble','Terrain','Fonds de commerce','Équipement et machinerie','Véhicules','Inventaire','Autre'];
+const AL_REGIONS = ['','Bas-Saint-Laurent','Saguenay–Lac-Saint-Jean','Capitale-Nationale','Mauricie','Estrie','Montréal','Outaouais','Abitibi-Témiscamingue','Côte-Nord','Nord-du-Québec','Gaspésie–Îles-de-la-Madeleine','Chaudière-Appalaches','Laval','Lanaudière','Laurentides','Montérégie','Centre-du-Québec'];
+const AL_VENTES = ['','Vente de syndic','Vente par encan',"Appel d'offres",'Vente pour taxes'];
+function alOptions(liste, vide){ return liste.map(v=>'<option value="'+v.replace(/"/g,'&quot;')+'">'+(v||vide)+'</option>').join(''); }
+function alBloc(i){
+  const div=document.createElement('div'); div.className='recherche';
+  div.innerHTML='<b>Recherche '+(i+1)+'</b><div class="grille">'
+    +'<label>Mot-clé (optionnel)<input class="al-mot" placeholder="Ex. génératrice, camion…"></label>'
+    +'<label>Catégorie<select class="al-cat">'+alOptions(AL_CATEGORIES,'Toutes les catégories')+'</select></label>'
+    +'<label>Région<select class="al-reg">'+alOptions(AL_REGIONS,'Toutes les régions')+'</select></label>'
+    +'<label>Type de vente<select class="al-vente">'+alOptions(AL_VENTES,'Tous les types de vente')+'</select></label>'
+    +'</div>'+(i>0?'<button type="button" class="retirer">Retirer cette recherche</button>':'');
+  const btn=div.querySelector('.retirer');
+  if(btn) btn.addEventListener('click',()=>{ div.remove(); alRenumeroter(); });
+  return div;
+}
+function alRenumeroter(){ document.querySelectorAll('#al-recherches .recherche b').forEach((b,i)=>b.textContent='Recherche '+(i+1)); }
+const alConteneur=document.getElementById('al-recherches');
+alConteneur.appendChild(alBloc(0));
+document.getElementById('al-ajouter').addEventListener('click',()=>{
+  if(alConteneur.children.length>=10) return;
+  alConteneur.appendChild(alBloc(alConteneur.children.length));
+});
+document.getElementById('al-envoyer').addEventListener('click',async()=>{
+  const msg=document.getElementById('al-msg');
+  const email=document.getElementById('al-email').value.trim();
+  if(!email){ msg.textContent='Entrez votre adresse courriel.'; return; }
+  if(!document.getElementById('al-consent').checked){ msg.textContent='Cochez la case de consentement pour vous inscrire.'; return; }
+  const recherches=[...alConteneur.querySelectorAll('.recherche')].map(div=>({
+    motCle:div.querySelector('.al-mot').value,
+    categorie:div.querySelector('.al-cat').value,
+    region:div.querySelector('.al-reg').value,
+    typeVente:div.querySelector('.al-vente').value
+  }));
+  msg.textContent='Envoi…';
+  try{
+    const rep=await fetch('https://adjuger-alertes.fredwalt.workers.dev/inscription',{
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email:email, recherches:recherches, consentement:true,
+        site_web:document.getElementById('al-site-web').value})
+    });
+    const d=await rep.json();
+    msg.textContent=d.message||d.erreur||'Réponse inattendue, réessayez.';
+  }catch(e){ msg.textContent="Échec de l'envoi, réessayez dans un moment."; }
+});
 </script>
 </body>
 </html>'''
