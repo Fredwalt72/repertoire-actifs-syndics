@@ -141,6 +141,7 @@ footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-
   <div class="count" id="count"></div>
   <div id="list"></div>
   <footer>
+    <nav aria-label="Pages par type de vente et par région" style="margin-bottom:12px;line-height:2">__LIENS_SEO__</nav>
     Ce répertoire est un index de recherche : il regroupe des renseignements publiés par les syndics et les encanteurs et pointe vers leurs offres officielles. Il ne vend rien, n'affiche aucun prix d'encan et ne remplace pas les documents du vendeur. Les biens sont vendus selon les conditions de chaque syndic ou encanteur, habituellement « tels quels, sans garantie ». Vérifiez toujours la date limite et les conditions sur la page officielle avant de soumissionner ou de miser.
   </footer>
 </div>
@@ -286,7 +287,199 @@ document.getElementById('al-envoyer').addEventListener('click',async()=>{
 MOIS_FR = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']
 aujourdhui = datetime.date.today()
 date_fr = f"{aujourdhui.day} {MOIS_FR[aujourdhui.month-1]} {aujourdhui.year}"
-html = html.replace('__DATA__', data_js).replace('__DATE__', date_fr).replace('__NB__', str(len(offres)))
+
+# --- Pages SEO par type de vente, région et ville (2026-12-15) ---
+# Générées à chaque passage à partir des données du jour. Une page
+# n'existe que s'il y a des lots réels derrière (régions : 3 lots et
+# plus, villes : 5 lots et plus) — pas de page vide pour Google.
+# Les anciens dossiers générés sont effacés avant régénération pour
+# ne pas laisser de page orpheline quand les lots disparaissent.
+import html as html_mod, re, shutil, unicodedata
+from collections import Counter
+
+def slug(texte):
+    s = unicodedata.normalize('NFD', texte or '')
+    s = ''.join(c for c in s if unicodedata.category(c) != 'Mn').lower()
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+def esc(texte):
+    return html_mod.escape(str(texte or ''), quote=True)
+
+def date_courte(iso):
+    if not iso:
+        return None
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.day} {MOIS_FR[d.month-1]} {d.year}"
+
+ANALYTICS = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f4aab1bc43d94282bc1ed90586b576a7"}'></script><!-- End Cloudflare Web Analytics -->"""
+
+def carte_lot(o):
+    badges = [o.get('typeVente'), o.get('type')]
+    limite = date_courte(o.get('dateLimite'))
+    badges.append(f"Limite : {limite}" if limite else
+                  ('Date de vente à déterminer' if o.get('typeVente') == 'Vente pour taxes'
+                   else 'Gré à gré — pas de date limite'))
+    lieu = ' · '.join(x for x in (o.get('ville'), o.get('region')) if x)
+    vendeur = ('Encanteur' if o.get('typeVente') == 'Vente par encan'
+               else 'Municipalité / MRC' if o.get('typeVente') == 'Vente pour taxes'
+               else 'Syndic')
+    bouton = ('Voir l’objet et le prix chez l’encanteur' if o.get('typeVente') == 'Vente par encan'
+              else 'Voir l’avis officiel' if o.get('typeVente') == 'Vente pour taxes'
+              else 'Voir l’offre chez le syndic')
+    prix = ''
+    if o.get('typeVente') != 'Vente par encan' and o.get('evaluation') is not None:
+        prix = f"<div class=\"price\">{o['evaluation']:,}".replace(',', ' ') + " $<small>Évaluation du syndic</small></div>"
+    items = o.get('items') or []
+    items_html = ''
+    if items:
+        items_html = ('<details><summary>Voir les items (' + str(len(items)) + ')</summary><ul class="items">'
+                      + ''.join(f'<li>{esc(it)}</li>' for it in items) + '</ul></details>')
+    return ('<div class="card"><h3>' + esc(o.get('titre')) + '</h3>'
+            + '<div class="badges">' + ''.join(f'<span class="badge">{esc(b)}</span>' for b in badges if b) + '</div>'
+            + (f'<div class="meta">{esc(o["note"])}</div>' if o.get('note') else '')
+            + '<div class="meta">'
+            + (f"<b>{esc(o['entreprise'])}</b><br>" if o.get('entreprise') else '')
+            + (f"{esc(lieu)}<br>" if lieu else '')
+            + f"{vendeur} : {esc(o.get('syndic'))}</div>"
+            + items_html
+            + f'<div class="row">{prix}<a class="btn" href="{esc(o.get("url"))}" target="_blank" rel="noopener">{bouton}</a></div></div>')
+
+def page_seo(chemin, titre, description, intro, lots, liens_nav):
+    lots = sorted(lots, key=lambda o: o.get('dateLimite') or '9999')
+    affiches = lots[:100]
+    reste = len(lots) - len(affiches)
+    url = 'https://adjuger.ca/' + chemin
+    nav = ' · '.join(f'<a href="/{c}">{esc(t)}</a>' for c, t in liens_nav)
+    return f"""<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(titre)}</title>
+<meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{url}">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="adjuger.ca">
+<meta property="og:title" content="{esc(titre)}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:url" content="{url}">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:image" content="https://adjuger.ca/og-image.png">
+<style>
+:root{{--bg:#f6f7f9;--surface:#fff;--muted-bg:#eef1f4;--text:#1c2530;--muted:#5b6a78;--border:#d8dee5;--accent:#0a5c6e;--on-accent:#fff}}
+@media (prefers-color-scheme: dark){{:root{{--bg:#12181d;--surface:#1b232a;--muted-bg:#232e37;--text:#e8edf1;--muted:#9db0bf;--border:#33414d;--accent:#3d9db5;--on-accent:#0b1418}}}}
+*{{box-sizing:border-box}}
+body{{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}}
+.wrap{{max-width:880px;margin:0 auto;padding:20px 14px 40px}}
+header{{display:flex;gap:14px;align-items:center;margin-bottom:6px}}
+header img.logo{{width:64px;height:64px;border-radius:12px;background:#fff;flex:0 0 auto}}
+h1{{margin:0 0 4px;font-size:22px;line-height:1.3}}
+.intro{{color:var(--muted);font-size:14px;line-height:1.6}}
+.count{{font-size:13px;color:var(--muted);margin:14px 0 12px}}
+.card{{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-bottom:10px}}
+.card h3{{margin:0 0 6px;font-size:16px;line-height:1.35}}
+.meta{{font-size:13px;color:var(--muted);line-height:1.55}}
+.meta b{{color:var(--text)}}
+.badges{{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}}
+.badge{{font-size:11px;padding:2px 8px;border-radius:99px;border:1px solid var(--border);background:var(--muted-bg)}}
+.row{{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}}
+.price{{font-size:16px;font-weight:700}}
+.price small{{font-weight:400;color:var(--muted);font-size:11px;display:block}}
+a.btn{{display:inline-block;padding:8px 13px;border-radius:8px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-size:13px;font-weight:600}}
+details{{margin-top:8px;font-size:13px}}
+ul.items{{margin:8px 0 2px;padding-left:20px;line-height:1.55}}
+footer{{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.9;border-top:1px solid var(--border);padding-top:14px}}
+footer a{{color:var(--accent)}}
+</style>
+{ANALYTICS}
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="/"><img class="logo" src="/logo.png" alt="Logo adjuger.ca" width="64" height="64"></a>
+    <div><h1>{esc(titre)}</h1></div>
+  </header>
+  <p class="intro">{esc(intro)} Mise à jour : {date_fr}. <a href="/">Chercher dans tout le répertoire</a> · <a href="/#alertes">Recevoir les nouveaux lots par courriel</a></p>
+  <div class="count">{len(lots)} lot{'s' if len(lots) > 1 else ''} ouvert{'s' if len(lots) > 1 else ''}{' — les ' + str(len(affiches)) + ' premiers par date limite sont affichés, le reste est dans la recherche' if reste else ''}.</div>
+  {''.join(carte_lot(o) for o in affiches)}
+  <footer>
+    <nav aria-label="Autres pages">{nav}</nav>
+    <p>adjuger.ca est un outil de recherche : il regroupe des renseignements publiés par les syndics, les encanteurs et les municipalités et pointe vers leurs offres officielles. Il ne vend rien et n'affiche aucun prix d'encan. Vérifiez toujours la date limite et les conditions sur la page officielle avant de soumissionner ou de miser.</p>
+  </footer>
+</div>
+</body>
+</html>
+"""
+
+# Définition des pages : (chemin, libellé nav, titre, description, intro, lots)
+pages = []
+par_type = Counter(o['typeVente'] for o in offres)
+if par_type.get('Vente pour taxes'):
+    lots = [o for o in offres if o['typeVente'] == 'Vente pour taxes']
+    pages.append(('ventes-pour-taxes/', 'Ventes pour taxes au Québec',
+                  'Ventes pour taxes au Québec — adjuger.ca',
+                  f"Les {len(lots)} ventes pour taxes présentement annoncées au Québec : municipalités et MRC, dates de vente et avis officiels. Outil de recherche gratuit, mis à jour du lundi au vendredi.",
+                  "Les ventes d'immeubles pour défaut de paiement des taxes annoncées par les municipalités et les MRC du Québec. Les listes d'immeubles paraissent surtout au printemps ; les ventes déjà annoncées sont ci-dessous, avec le lien vers l'avis officiel.",
+                  lots))
+if par_type.get('Vente de syndic'):
+    lots = [o for o in offres if o['typeVente'] == 'Vente de syndic']
+    pages.append(('ventes-de-syndics/', 'Ventes de syndics de faillite',
+                  'Ventes de syndics de faillite au Québec — adjuger.ca',
+                  f"Les {len(lots)} actifs présentement vendus par les syndics autorisés en insolvabilité au Québec : immeubles, équipements, véhicules et fonds de commerce. Liens vers les offres officielles.",
+                  "Les actifs d'entreprises en faillite ou en insolvabilité vendus par les syndics autorisés au Québec. Chaque fiche pointe vers l'offre officielle du syndic, où se trouvent les conditions et les documents.",
+                  lots))
+if par_type.get('Vente par encan'):
+    lots = [o for o in offres if o['typeVente'] == 'Vente par encan']
+    pages.append(('encans/', 'Encans au Québec',
+                  'Encans au Québec : objets présentement aux enchères — adjuger.ca',
+                  f"Les {len(lots)} objets présentement aux encans au Québec, sans prix affiché : cherchez un objet et cliquez pour voir le prix en cours chez l'encanteur. Mis à jour du lundi au vendredi.",
+                  "Les objets présentement offerts aux encans au Québec. Aucun prix n'est affiché ici : le prix en cours et les conditions sont chez l'encanteur, en cliquant sur la fiche.",
+                  lots))
+for region, nb in Counter(o.get('region') for o in offres if o.get('region') and ',' not in o['region']).most_common():
+    if nb < 3:
+        continue
+    lots = [o for o in offres if o.get('region') == region]
+    pages.append((f'region/{slug(region)}/', f'Encans et faillites — {region}',
+                  f'Encans, faillites et ventes pour taxes — {region} | adjuger.ca',
+                  f"Les {nb} lots présentement ouverts dans la région {region} : ventes de syndics de faillite, objets aux encans et ventes pour taxes, avec liens vers les offres officielles.",
+                  f"Tous les lots présentement ouverts dans la région {region} : actifs vendus par les syndics de faillite, objets aux encans et ventes pour taxes.",
+                  lots))
+for ville, nb in Counter(o.get('ville') for o in offres if o.get('ville') and ',' not in o['ville']).most_common():
+    if nb < 5:
+        continue
+    lots = [o for o in offres if o.get('ville') == ville]
+    pages.append((f'ville/{slug(ville)}/', f'Encans et faillites — {ville}',
+                  f'Encans, faillites et ventes pour taxes à {ville} | adjuger.ca',
+                  f"Les {nb} lots présentement ouverts à {ville} : ventes de syndics de faillite, objets aux encans et ventes pour taxes, avec liens vers les offres officielles.",
+                  f"Tous les lots présentement ouverts à {ville} : actifs vendus par les syndics de faillite, objets aux encans et ventes pour taxes.",
+                  lots))
+
+liens_nav = [(c, t) for c, t, *_ in pages]
+for dossier in ('ventes-pour-taxes', 'ventes-de-syndics', 'encans', 'region', 'ville'):
+    chemin_dossier = os.path.join(BASE, dossier)
+    if os.path.isdir(chemin_dossier):
+        shutil.rmtree(chemin_dossier)
+for chemin, _libelle, titre, description, intro, lots in pages:
+    sortie = os.path.join(BASE, chemin, 'index.html')
+    os.makedirs(os.path.dirname(sortie), exist_ok=True)
+    open(sortie, 'w', encoding='utf-8').write(
+        page_seo(chemin, titre, description, intro, lots, liens_nav))
+
+sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+for chemin in [''] + [c for c, *_ in pages]:
+    sitemap += ['  <url>', f'    <loc>https://adjuger.ca/{chemin}</loc>',
+                f'    <lastmod>{aujourdhui.isoformat()}</lastmod>',
+                '    <changefreq>daily</changefreq>', '  </url>']
+sitemap.append('</urlset>')
+open(os.path.join(BASE, 'sitemap.xml'), 'w', encoding='utf-8').write('\n'.join(sitemap) + '\n')
+
+liens_accueil = ' · '.join(f'<a href="/{c}">{esc(t)}</a>' for c, t in liens_nav)
+html = (html.replace('__DATA__', data_js).replace('__DATE__', date_fr)
+        .replace('__NB__', str(len(offres))).replace('__LIENS_SEO__', liens_accueil))
 out = os.path.join(BASE, 'index.html')
 open(out, 'w', encoding='utf-8').write(html)
 print('page écrite:', out, len(html), 'caractères | lots:', html.count('"dateLimite"'))
+print('pages SEO:', len(pages), [c for c, *_ in pages])
