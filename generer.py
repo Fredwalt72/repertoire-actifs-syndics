@@ -90,6 +90,7 @@ footer{margin-top:26px;font-size:12px;color:var(--muted);line-height:1.6;border-
 .alertes .retirer{background:none;border:0;color:#c0392b;cursor:pointer;padding:6px 0 0;font-size:13px}
 #al-msg{margin-top:12px;font-size:14px;line-height:1.5}
 </style>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f4aab1bc43d94282bc1ed90586b576a7"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
 <div class="wrap">
