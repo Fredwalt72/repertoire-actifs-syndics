@@ -263,108 +263,6 @@
     ]
   },
   {
-    "dateLimite": "2026-12-17",
-    "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
-    "evaluation": 72000,
-    "mode": "Appel d'offres",
-    "region": "Capitale-Nationale",
-    "syndic": "Tremblay & Cie Ltée",
-    "titre": "Inventaire de marchandise de quincaillerie — lot 1 (Quincaillerie Corriveau, Sillery)",
-    "type": "Inventaire",
-    "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
-    "ville": "Québec",
-    "items": [
-      "Matériel électrique et de plomberie",
-      "Accessoires et outils de quincaillerie",
-      "Produits de nettoyage et de maintenance"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-17",
-    "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
-    "evaluation": null,
-    "mode": "Appel d'offres",
-    "region": "Capitale-Nationale",
-    "syndic": "Tremblay & Cie Ltée",
-    "titre": "Équipement et outillage — lot 2 (Quincaillerie Corriveau, Sillery)",
-    "type": "Équipement et machinerie",
-    "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
-    "ville": "Québec",
-    "items": [
-      "2 distributeurs automatiques de colorants pour peinture Fluid Management",
-      "Brasseur de peinture à vortex Fluid Management",
-      "Machine à duplication de clefs semi-automatique Ilco",
-      "Lots d'outils à main variés"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-17",
-    "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
-    "evaluation": null,
-    "mode": "Appel d'offres",
-    "region": "Capitale-Nationale",
-    "syndic": "Tremblay & Cie Ltée",
-    "titre": "Étalage et étagères de quincaillerie — lot 3 (Quincaillerie Corriveau, Sillery)",
-    "type": "Équipement et machinerie",
-    "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
-    "ville": "Québec",
-    "items": [
-      "22 sections d'étagères à panneaux de 4 pi et 2 de 3 pi",
-      "9 sections d'étagères à panneaux 2 faces de 5 pi",
-      "7 sections d'étagères de bout de rangée de 3 pi",
-      "2 sections d'étagères 4 faces de 4 pi x 4 pi",
-      "Présentoirs variés, avec crochets, tablettes et paniers"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-17",
-    "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
-    "evaluation": null,
-    "mode": "Appel d'offres",
-    "region": "Capitale-Nationale",
-    "syndic": "Tremblay & Cie Ltée",
-    "titre": "Ameublement — lot 4 (Quincaillerie Corriveau, Sillery)",
-    "type": "Autre",
-    "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
-    "ville": "Québec",
-    "items": [
-      "Moniteurs, claviers, imprimantes",
-      "Classeurs, coffre-fort",
-      "Fauteuils, chaises, ventilateur, table",
-      "Réfrigérateur, armoire en métal"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-17",
-    "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
-    "evaluation": null,
-    "mode": "Appel d'offres",
-    "region": "Capitale-Nationale",
-    "syndic": "Tremblay & Cie Ltée",
-    "titre": "Chariot élévateur au propane Yale GLP050TGE85 — lot 5 (Quincaillerie Corriveau, Sillery)",
-    "type": "Équipement et machinerie",
-    "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
-    "ville": "Québec",
-    "items": [
-      "Chariot élévateur au propane Yale GLP050TGE85, série AB75B09694X, 10 850 heures"
-    ]
-  },
-  {
-    "dateLimite": "2026-12-17",
-    "entreprise": "Quincaillerie Corriveau (Sillery) inc.",
-    "evaluation": null,
-    "mode": "Appel d'offres",
-    "region": "Capitale-Nationale",
-    "syndic": "Tremblay & Cie Ltée",
-    "titre": "Camion cube GMC Savana 2500 2017, boîte 14 pi — lot 6 (Quincaillerie Corriveau, Sillery)",
-    "type": "Véhicules",
-    "url": "https://actifsavendre.tremblaycie.com/faillites/quincaillerie-corriveau-sillery-inc-quincaillerie-situee-a-quebec/",
-    "ville": "Québec",
-    "items": [
-      "Camion cube GMC Savana 2500 2017, boîte de 14 pieds, 137 469 km, NIV 1HA07SFF5HN000069"
-    ]
-  },
-  {
     "dateLimite": "2027-01-11",
     "entreprise": "Ferme Tournevent inc. et 9273-5877 Québec inc.",
     "evaluation": 2521200,
@@ -575,6 +473,85 @@
     "ville": "Longueuil",
     "items": [
       "10 toits souples pour Jeep"
+    ]
+  },
+  {
+    "dateLimite": "2027-01-12",
+    "entreprise": "9447-9391 Québec inc. (Piscines Spas Etchetera)",
+    "evaluation": 90900,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Lemieux Nolet inc.",
+    "titre": "Équipements et marchandises — lot 1 (Piscines Spas Etchetera, Beloeil)",
+    "type": "Équipement et machinerie",
+    "url": "https://actifsavendre.lemieuxnoletsyndic.com/entreprise-ou-particulier/9447-9391-Quebec-inc-Piscines-spas-Etchetera-Offre-globale/actif/Equipements-et-marchandises",
+    "ville": "Beloeil",
+    "items": [
+      "Équipements électroniques",
+      "Équipements de bureau",
+      "Équipements et marchandises de piscine"
+    ]
+  },
+  {
+    "dateLimite": "2027-01-12",
+    "entreprise": "9447-9391 Québec inc. (Piscines Spas Etchetera)",
+    "evaluation": 5000,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Lemieux Nolet inc.",
+    "titre": "Spa Dreammaker Spas 6 places — lot A-02 (Piscines Spas Etchetera, Beloeil)",
+    "type": "Autre",
+    "url": "https://actifsavendre.lemieuxnoletsyndic.com/entreprise-ou-particulier/9447-9391-Quebec-inc-Piscines-spas-Etchetera-Offre-globale/actif/Spa",
+    "ville": "Beloeil",
+    "items": [
+      "Spa Dreammaker Spas, 6 places"
+    ]
+  },
+  {
+    "dateLimite": "2027-01-12",
+    "entreprise": "9447-9391 Québec inc. (Piscines Spas Etchetera)",
+    "evaluation": 7000,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Lemieux Nolet inc.",
+    "titre": "Cuisine extérieure en métal avec barbecue — lot A-03 (Piscines Spas Etchetera, Beloeil)",
+    "type": "Autre",
+    "url": "https://actifsavendre.lemieuxnoletsyndic.com/entreprise-ou-particulier/9447-9391-Quebec-inc-Piscines-spas-Etchetera-Offre-globale/actif/Cuisine-exterieure",
+    "ville": "Beloeil",
+    "items": [
+      "Cuisine extérieure en métal avec barbecue"
+    ]
+  },
+  {
+    "dateLimite": "2027-01-12",
+    "entreprise": "9447-9391 Québec inc. (Piscines Spas Etchetera)",
+    "evaluation": 2000,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Lemieux Nolet inc.",
+    "titre": "Chariot élévateur au propane Yale GLC060TE — lot T-01 (Piscines Spas Etchetera, Beloeil)",
+    "type": "Équipement et machinerie",
+    "url": "https://actifsavendre.lemieuxnoletsyndic.com/entreprise-ou-particulier/9447-9391-Quebec-inc-Piscines-spas-Etchetera-Offre-globale/actif/Chariot-elevateur-au-propane",
+    "ville": "Beloeil",
+    "items": [
+      "Chariot élévateur au propane Yale GLC060TE, capacité 6 000 lb, 8 437 heures, défectueux"
+    ]
+  },
+  {
+    "dateLimite": "2027-01-12",
+    "entreprise": "9447-9391 Québec inc. (Piscines Spas Etchetera)",
+    "evaluation": null,
+    "mode": "Appel d'offres",
+    "region": "Montérégie",
+    "syndic": "Lemieux Nolet inc.",
+    "titre": "Actif intangible — nom de commerce, téléphone, site Web — lot 5 (Piscines Spas Etchetera, Beloeil)",
+    "type": "Autre",
+    "url": "https://actifsavendre.lemieuxnoletsyndic.com/entreprise-ou-particulier/9447-9391-Quebec-inc-Piscines-spas-Etchetera-Offre-globale/actif/Actif-intangible",
+    "ville": "Beloeil",
+    "items": [
+      "Nom de commerce",
+      "Numéro de téléphone",
+      "Site Web"
     ]
   }
 ]
