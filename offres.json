@@ -553,5 +553,196 @@
       "Numéro de téléphone",
       "Site Web"
     ]
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Inventaire",
+    "titre": "Marchandises de démonstration — lot 1 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 36092,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/marchandises-de-demonstration/",
+    "items": [
+      "Douches",
+      "Baignoires",
+      "Toilettes",
+      "Éviers",
+      "Robinetterie",
+      "Luminaires"
+    ]
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Équipement et machinerie",
+    "titre": "Équipement, outillage et mobilier — lot 2 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 284500,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/equipement-outillage-et-mobilier/",
+    "items": [
+      "Équipement de magasin (présentoirs, gondoles, rayonnages)",
+      "Outillage",
+      "Mobilier de bureau",
+      "Équipement d'entrepôt"
+    ]
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Équipement et machinerie",
+    "titre": "Chariot élévateur diesel Manitou TMT55 2009 — lot 3 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 17000,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/chariot-elevateur-diesel-manitou-tmt55-2009/",
+    "items": []
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Équipement et machinerie",
+    "titre": "Chariot élévateur diesel Hyster H90FT 2012 — lot 4 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 20000,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/chariot-elevateur-diesel-hyster-h90ft-2012/",
+    "items": []
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Équipement et machinerie",
+    "titre": "Chariot élévateur diesel Caterpillar DP45K-D2 2007 avec gratte à neige — lot 5 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 31500,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/chariot-elevateur-diesel-caterpillar-dp45k-d2-2007-avec-gratte-a-neige/",
+    "items": []
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Équipement et machinerie",
+    "titre": "Chariot élévateur électrique Toyota 7FBEU20 et chariot élévateur au propane Toyota 8FGU30 (bon pour les pièces) — lot 6 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 10000,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/chariot-elevateur-electrique-toyota-7fbeu20-et-chariot-elevateur-au-propane-toyota-8fgu30-bon-pour-les-pieces/",
+    "items": []
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Véhicules",
+    "titre": "Camion plateforme 12 roues Kenworth T400 2011, 24 pieds, avec grue Atlas — lot 7 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 95000,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/camion-plateforme-12-roues-kenworth-t400-2011-24-pieds-avec-grue-atlas/",
+    "items": []
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Véhicules",
+    "titre": "Camion tracteur 12 roues Sterling LT9513 2007, 23 pieds — lot 8 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 35000,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/camion-tracteur-12-roues-sterling-lt9513-2007-23-pieds/",
+    "items": []
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Véhicules",
+    "titre": "Camion plateforme 10 roues International PayStar 5600i 2003, 24 pieds, avec grue Atlas Terex — lot 9 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 40000,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/camion-plateforme-10-roues-international-paystar-5600i-2003-24-pieds-avec-grue-atlas-terex/",
+    "items": []
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Véhicules",
+    "titre": "Camion cube 14 pieds Chevrolet Express 3500 2009 avec paroi latérale en toile — lot 10 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 12000,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/camion-cube-14-pieds-chevrolet-express-3500-2009-avec-paroi-lateral-en-toile/",
+    "items": []
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Véhicules",
+    "titre": "Camion plateforme 6 roues Hino 185 2009, 18 pieds — lot 11 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 12000,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/camion-plateforme-6-roues-hino-185-2009-18-pieds/",
+    "items": []
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Équipement et machinerie",
+    "titre": "Matériel informatique — lot 12 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 12400,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/materiel-informatique/",
+    "items": [
+      "Caisses",
+      "Imprimantes",
+      "Ordinateurs",
+      "Serveurs"
+    ]
+  },
+  {
+    "entreprise": "Centre de Rénovation F D S inc.",
+    "syndic": "Raymond Chabot inc.",
+    "ville": "Saguenay",
+    "region": "Saguenay–Lac-Saint-Jean",
+    "dateLimite": "2027-01-12",
+    "mode": "Appel d'offres",
+    "type": "Équipement et machinerie",
+    "titre": "Équipement et mobilier pouvant être considéré fixe à l'immeuble — lot 13 (Centre de Rénovation F D S inc., Saguenay)",
+    "evaluation": 17500,
+    "url": "https://www.raymondchabot.com/fr/entreprise/actifs-a-vendre/equipement-et-mobilier-pouvant-etre-considere-fixe-a-limmeuble/",
+    "items": [
+      "Enseignes",
+      "Comptoirs",
+      "Caméra de sécurité",
+      "Vente en continuité d'exploitation seulement selon la fiche"
+    ]
   }
 ]
