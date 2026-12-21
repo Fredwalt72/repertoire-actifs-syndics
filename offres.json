@@ -744,5 +744,133 @@
       "Caméra de sécurité",
       "Vente en continuité d'exploitation seulement selon la fiche"
     ]
+  },
+  {
+    "entreprise": "9537-1258 Québec inc. (Carrefour Dollar +)",
+    "syndic": "Lemieux Nolet inc.",
+    "type": "Inventaire",
+    "ville": "Sherbrooke",
+    "region": "Estrie",
+    "evaluation": 151000,
+    "dateLimite": "2027-01-07",
+    "mode": "Appel d'offres",
+    "url": "https://actifsavendre.lemieuxnoletsyndic.com/entreprise-ou-particulier/9537-1258-Quebec-inc-Carrefour-Dollar-Plus-Offre-global/actif/Lot-de-marchandises-diverses",
+    "titre": "Lot de marchandises diverses — lot 1 (Carrefour Dollar +, Sherbrooke)",
+    "items": [
+      "Marchandises de magasin à prix unique : jouets, articles saisonniers, confiseries, produits de nettoyage et d'hygiène, papeterie, quincaillerie légère, décoration, accessoires électroniques",
+      "Marchandises en magasin et en entrepôt, 820, rue Wellington Sud, Sherbrooke",
+      "Offre globale ou lots séparés; limite avant 15 h le 7 janvier 2027"
+    ]
+  },
+  {
+    "entreprise": "9537-1258 Québec inc. (Carrefour Dollar +)",
+    "syndic": "Lemieux Nolet inc.",
+    "type": "Équipement et machinerie",
+    "ville": "Sherbrooke",
+    "region": "Estrie",
+    "evaluation": 63000,
+    "dateLimite": "2027-01-07",
+    "mode": "Appel d'offres",
+    "url": "https://actifsavendre.lemieuxnoletsyndic.com/entreprise-ou-particulier/9537-1258-Quebec-inc-Carrefour-Dollar-Plus-Offre-global/actif/Lot-d-equipements-commerciaux",
+    "titre": "Lot d'équipements commerciaux — lot 2 (Carrefour Dollar +, Sherbrooke)",
+    "items": [
+      "Rayonnages et présentoirs",
+      "Comptoirs-caisses et systèmes de caisse/POS",
+      "Réfrigérateurs et congélateurs commerciaux",
+      "Chariots et paniers",
+      "Mobilier de bureau",
+      "Équipements d'entrepôt et de manutention",
+      "Offre globale ou lots séparés; limite avant 15 h le 7 janvier 2027"
+    ]
+  },
+  {
+    "entreprise": "9537-1258 Québec inc. (Carrefour Dollar +)",
+    "syndic": "Lemieux Nolet inc.",
+    "type": "Autre",
+    "ville": "Sherbrooke",
+    "region": "Estrie",
+    "evaluation": 11000,
+    "dateLimite": "2027-01-07",
+    "mode": "Appel d'offres",
+    "url": "https://actifsavendre.lemieuxnoletsyndic.com/entreprise-ou-particulier/9537-1258-Quebec-inc-Carrefour-Dollar-Plus-Offre-global/actif/Modifications-de-batiment",
+    "titre": "Modifications de bâtiment — lot 3 (Carrefour Dollar +, Sherbrooke)",
+    "items": [
+      "Vestibule d'entrée",
+      "Enseignes extérieures et intérieures",
+      "Aménagements du magasin, 820, rue Wellington Sud, Sherbrooke",
+      "La fiche signale un litige possible avec le locateur sur la propriété de ces biens",
+      "Offre globale ou lots séparés; limite avant 15 h le 7 janvier 2027"
+    ]
+  },
+  {
+    "entreprise": "9538-3964 Québec inc. (Mode Élite Import)",
+    "syndic": "Lemieux Nolet inc.",
+    "type": "Inventaire",
+    "ville": "Sherbrooke",
+    "region": "Estrie",
+    "evaluation": 90500,
+    "dateLimite": "2027-01-07",
+    "mode": "Appel d'offres",
+    "url": "https://actifsavendre.lemieuxnoletsyndic.com/entreprise-ou-particulier/9538-3964-Quebec-inc-Mode-Elite-Import-Offre-global/actif/Divers-produits-d-entrepots",
+    "titre": "Divers produits d'entrepôts — lot 1 (Mode Élite Import, Sherbrooke)",
+    "items": [
+      "Stocks de vêtements et accessoires de mode importés",
+      "Produits d'entrepôt",
+      "Mobilier et équipement de bureau, dont ensemble ordinateur HP, moniteur, clavier/souris et imprimante d'étiquettes thermique",
+      "Offre globale ou lots séparés; limite avant 15 h le 7 janvier 2027"
+    ]
+  },
+  {
+    "entreprise": "9538-3964 Québec inc. (Mode Élite Import)",
+    "syndic": "Lemieux Nolet inc.",
+    "type": "Équipement et machinerie",
+    "ville": "Sherbrooke",
+    "region": "Estrie",
+    "evaluation": 15000,
+    "dateLimite": "2027-01-07",
+    "mode": "Appel d'offres",
+    "url": "https://actifsavendre.lemieuxnoletsyndic.com/entreprise-ou-particulier/9538-3964-Quebec-inc-Mode-Elite-Import-Offre-global/actif/Chariot-elevateur-a-batterie",
+    "titre": "Chariot élévateur à batterie Toyota défectueux — lot 2 (Mode Élite Import, Sherbrooke)",
+    "items": [
+      "Chariot élévateur électrique Toyota à batterie, publié comme défectueux",
+      "Offre globale ou lots séparés; limite avant 15 h le 7 janvier 2027"
+    ]
+  },
+  {
+    "entreprise": "Laboratoires XPR inc.",
+    "syndic": "Bresse syndics inc.",
+    "type": "Fonds de commerce",
+    "ville": null,
+    "region": null,
+    "evaluation": null,
+    "dateLimite": "2027-01-29",
+    "mode": "Appel d'offres",
+    "url": "https://bresse.com/actifs/laboratoires-xpr-inc-jeu-realite-virtuelle-en-ligne/",
+    "titre": "Jeu de réalité virtuelle en ligne « Taebo Reboot » (Laboratoires XPR inc.)",
+    "items": [
+      "Jeu de réalité virtuelle en ligne « Taebo Reboot »",
+      "Licence Taebo",
+      "Plateforme en ligne",
+      "Propriété intellectuelle associée",
+      "Ville des actifs et évaluation non publiées sur la fiche; limite 29 janvier 2027, 13 h 30"
+    ]
+  },
+  {
+    "entreprise": "Fromagerie Gilbert Inc",
+    "syndic": "MNP ltée",
+    "type": "Immeuble commercial ou industriel",
+    "ville": "Saint-Joseph-de-Beauce",
+    "region": "Chaudière-Appalaches",
+    "evaluation": null,
+    "dateLimite": "2027-01-27",
+    "mode": "Appel d'offres",
+    "url": "https://mnpdettes.ca/fr/restructuration-entreprise/mandats-courants-de-la-societe/actifs-destines-a-la-vente/fromagerie-gilbert-inc",
+    "titre": "Actifs de fromagerie — bâtiment industriel, terrain et équipements (Fromagerie Gilbert Inc, Saint-Joseph-de-Beauce)",
+    "items": [
+      "Terrain de 54 293 pi², zonage agricole",
+      "Bâtiment industriel d'environ 10 210 pi²",
+      "Équipements de production fromagère",
+      "Visites publiées les 6 et 13 janvier 2027; limite 27 janvier 2027, 14 h"
+    ]
   }
 ]
