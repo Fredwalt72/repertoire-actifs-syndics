@@ -2,77 +2,67 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://adjuger.ca/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://adjuger.ca/ventes-pour-taxes/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://adjuger.ca/ventes-de-syndics/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://adjuger.ca/region/saguenay-lac-saint-jean/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://adjuger.ca/region/monteregie/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://adjuger.ca/region/mauricie/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://adjuger.ca/region/lanaudiere/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
+    <loc>https://adjuger.ca/region/monteregie/</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://adjuger.ca/region/estrie/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://adjuger.ca/region/montreal/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://adjuger.ca/ville/saguenay/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://adjuger.ca/ville/hebertville/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://adjuger.ca/ville/saint-calixte/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
-  <url>
-    <loc>https://adjuger.ca/ville/longueuil/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://adjuger.ca/ville/beloeil/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
   </url>
   <url>
     <loc>https://adjuger.ca/ville/sherbrooke/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
   </url>
 </urlset>
